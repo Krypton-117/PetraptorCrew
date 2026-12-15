@@ -1,6 +1,8 @@
 # A creature with a career
 
-A raptor must be able to pursue prey, tow a human and come back as the same crew member after a voyage. These features have different owners. The animal owns autonomous movement. The career record supplies crew services. Each action has a single input source.
+[中文技术说明](creature-crew.zh-CN.md)
+
+**Orders change priorities inside the original animal AI.** Giving a raptor a guard order leaves the native `EnemyAIController` in charge. The order identifies a leader, affects which targets are eligible and how they rank, and constrains movement. Taking control from the roster pauses the autonomous update and hands input to the player. The crew record supplies long-term identity and services without starting a human controller.
 
 ```mermaid
 flowchart TD
@@ -13,6 +15,8 @@ flowchart TD
     H -->|No| A[EnemyAIController]
     O[Orders, stance and assigned target] --> F[Eligibility, priority and range]
     F --> A
+    O --> D[Leader or destination]
+    D --> G
     A --> G[Movement and crossing checks]
     G --> M[Animal movement and actions]
     P --> T[Campaign transition]
@@ -20,6 +24,14 @@ flowchart TD
     C --> T
     T --> I
 ```
+
+## A diver under guard
+
+1. [Commands.cs](../src/Actions/Commands.cs) records the leader and order. `BeginCommand` clears old intent and routing. `ResetAnimal` preserves genuine survival responses such as fleeing from danger.
+2. [Animal.cs](../src/Actions/Animal.cs) adjusts the candidates considered for this raptor. In a defensive stance the leader gets a follow weight of **22**. A nearby, eligible enemy threatening the diver can receive an attack weight of **100**. The native controller still weighs perception, memory, distance and the current target. The numbers are relative weights, never probabilities or instructions to perform an action immediately.
+3. Eligibility comes first. `LegalPrey` can exclude a friendly creature, a target beyond the permitted area or a corpse of unknown origin. A high weight cannot make those targets legal. The animal can still respond to danger.
+4. [Navigation.cs](../src/Actions/Navigation.cs) supplies formation points or destinations during idle, patrol and follow states. The [boundary checks](../src/Actions/Boundary.cs) require an observed human crossing to follow through an exterior opening. A specific breach request has its own [bounded action](../src/Actions/Obstacle.cs) inside the movement hook. These behaviors need more than a priority change.
+5. Switching to the raptor skips the native autonomous update. Releasing control clears held inputs before reevaluating the order. No second decision loop runs in parallel.
 
 ## 1. Give the animal a crew identity
 

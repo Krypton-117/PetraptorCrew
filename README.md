@@ -10,7 +10,11 @@ Raise a pet mudraptor from a hatchling to a veteran. Send it to escort a diver, 
 
 ## One animal controller, one persistent crew record
 
-The central design problem is how to give a creature a career without replacing its instincts. A raptor uses the game's `EnemyAIController` for autonomous behavior. The crew record provides a name, job, XP, talent progression, a place on the roster and saved identity. Orders filter the animal's targets and steer it toward a leader or destination. Direct control hands movement to the player.
+The central design problem is how to give a creature a career without replacing its instincts. A raptor uses the game's `EnemyAIController` for autonomous behavior. The crew record provides a name, job, XP, talent progression, a place on the roster and saved identity.
+
+**Giving an order changes what the animal prioritizes.** When a diver needs an escort, the diver becomes a follow target. If an eligible enemy threatens the diver, defending them can outweigh following. The same animal AI considers perception, memory, distance and survival. The order also limits eligible targets and where the raptor may go. No human AI runs alongside it.
+
+**Taking control** from the roster pauses that autonomous update. When you switch back, the raptor clears held inputs and reassesses its order.
 
 The [engineering guide](docs/creature-crew.md) walks through controller handoff, corpse provenance, airlock crossings, growth and a rendering bug caused by giving an animal a human career record. The current implementation targets pet mudraptors. Other species require explicit adaptations.
 

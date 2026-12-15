@@ -1,0 +1,8 @@
+<Jobs>
+  <Job identifier="ptc_raptor" hiddenjob="true" minnumber="0" maxnumber="0" initialcount="0" uicolor="0.35,0.82,0.76" vitalitymodifier="0" pricemultiplier="0" idlebehavior="StayInHull">
+    <Jobicon><sprite texture="%ModDir%/Assets/Crest.png" sourcerect="0,0,128,128" origin="0.5,0.5"/></Jobicon>
+    <JobiconSmall><sprite texture="%ModDir%/Assets/Crest.png" sourcerect="0,0,128,128" origin="0.5,0.5"/></JobiconSmall>
+    <Skills><Skill identifier="mechanical" level="0,0" primary="true" pricemultiplier="0"/></Skills>
+    <ItemSet />
+  </Job>
+</Jobs>

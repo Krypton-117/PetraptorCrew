@@ -1,0 +1,3 @@
+<PluginInfos notsyncedinmultiplayer="true">
+  <MainAssemblyInfo assemblypath="%ModDir%/PetraptorCrew.dll" platforms="Windows" targets="Client" />
+</PluginInfos>

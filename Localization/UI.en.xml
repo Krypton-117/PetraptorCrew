@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <ptc.ui.unavailable>This order is unavailable to raptors</ptc.ui.unavailable>
+  <ptc.ui.orders_title>Raptor orders</ptc.ui.orders_title>
+  <ptc.ui.memorial>Memorial</ptc.ui.memorial>
+  <ptc.ui.select_obstacle>Choose a destructible, non-allied obstacle</ptc.ui.select_obstacle>
+  <ptc.ui.select_target>Choose a visible target in this area</ptc.ui.select_target>
+  <ptc.ui.follow>Follow</ptc.ui.follow>
+  <ptc.ui.hold>Hold</ptc.ui.hold>
+  <ptc.ui.return>Return</ptc.ui.return>
+  <ptc.ui.attack>Attack</ptc.ui.attack>
+  <ptc.ui.goto>Go to</ptc.ui.goto>
+  <ptc.ui.roam>Roam</ptc.ui.roam>
+  <ptc.ui.guard>Guard</ptc.ui.guard>
+  <ptc.ui.patrol>Patrol</ptc.ui.patrol>
+  <ptc.ui.eat>Eat</ptc.ui.eat>
+  <ptc.ui.avoid>Avoid</ptc.ui.avoid>
+  <ptc.ui.breach>Breach</ptc.ui.breach>
+  <ptc.ui.passive>Passive</ptc.ui.passive>
+  <ptc.ui.aggressive>Aggressive</ptc.ui.aggressive>
+  <ptc.ui.defensive>Defensive</ptc.ui.defensive>
+  <ptc.ui.records_hint>Click to cycle through service and memorial records</ptc.ui.records_hint>
+  <ptc.ui.next>Next</ptc.ui.next>
+  <ptc.ui.stance_hint>Cycle engagement rules independently of orders</ptc.ui.stance_hint>
+  <ptc.ui.breach_hint>Only the selected obstacle. Allied vessels excluded.</ptc.ui.breach_hint>
+  <ptc.ui.roar_hint>Wild roar can stun allies too</ptc.ui.roar_hint>
+  <ptc.ui.rally>Rally</ptc.ui.rally>
+  <ptc.ui.withdraw>Withdraw</ptc.ui.withdraw>
+  <ptc.ui.pick_hint> · LMB confirm, RMB or Esc cancel</ptc.ui.pick_hint>
+  <ptc.ui.close>Close</ptc.ui.close>
+  <ptc.ui.escort_wait> · Waiting for escort</ptc.ui.escort_wait>
+  <ptc.ui.combat_hint>   Bite, Shift to ram, kick on land while carrying</ptc.ui.combat_hint>
+  <ptc.ui.leader>Leader  ›  </ptc.ui.leader>
+  <ptc.ui.stance>Stance · </ptc.ui.stance>
+  <ptc.ui.roar_locked>Wild roar · Not learned</ptc.ui.roar_locked>
+  <ptc.ui.roar>Wild roar</ptc.ui.roar>
+  <ptc.ui.return_blocked>Return blocked. Holding here.</ptc.ui.return_blocked>
+  <ptc.ui.path_blocked>Path blocked. Movement stopped.</ptc.ui.path_blocked>
+  <ptc.ui.juvenile>Juvenile</ptc.ui.juvenile>
+  <ptc.ui.subadult>Subadult</ptc.ui.subadult>
+  <ptc.ui.adult>Adult</ptc.ui.adult>
+  <ptc.ui.prime>Prime</ptc.ui.prime>
+  <ptc.ui.veteran>Veteran</ptc.ui.veteran>
+  <ptc.ui.solo>Solo</ptc.ui.solo>
+  <ptc.ui.pack_number>Pack </ptc.ui.pack_number>
+  <ptc.ui.all>All ×</ptc.ui.all>
+  <ptc.ui.single>Single</ptc.ui.single>
+  <ptc.ui.in_memory>In memory · </ptc.ui.in_memory>
+  <ptc.ui.transferred>Transferred</ptc.ui.transferred>
+  <ptc.ui.gift>Gift</ptc.ui.gift>
+  <ptc.ui.hatched>Hatched</ptc.ui.hatched>
+  <ptc.ui.recruited>Recruited</ptc.ui.recruited>
+  <ptc.ui.service>Service {0:0.0} h    Trips {1}    Kills {2}    Rescues {3}    Sites {4}</ptc.ui.service>
+  <ptc.ui.joined>Joined</ptc.ui.joined>
+  <ptc.ui.settlement>Settlement {0}</ptc.ui.settlement>
+  <ptc.ui.product_failed>Pet product commit failed: </ptc.ui.product_failed>
+  <ptc.ui.torso>Torso / body</ptc.ui.torso>
+  <ptc.ui.head>Head</ptc.ui.head>
+  <ptc.ui.left_leg>Left leg</ptc.ui.left_leg>
+  <ptc.ui.right_leg>Right leg</ptc.ui.right_leg>
+  <ptc.ui.tail>Tail</ptc.ui.tail>
+  <ptc.ui.mouth>Mouth</ptc.ui.mouth>
+  <ptc.ui.armor>Armor</ptc.ui.armor>
+  <ptc.ui.pack>Pack</ptc.ui.pack>
+  <ptc.ui.collar>Collar</ptc.ui.collar>
+  <ptc.ui.tether>Tether</ptc.ui.tether>
+  <ptc.ui.orders>Orders</ptc.ui.orders>
+  <ptc.ui.records>Raptor orders · Pack and service records</ptc.ui.records>
+  <ptc.ui.sense>Sense</ptc.ui.sense>
+  <ptc.ui.sense_hint>Senses · Red thermal cues for hidden living beings within 10 m on land. Underwater, sounds and echoes appear only at screen edges</ptc.ui.sense_hint>
+  <ptc.ui.call>Call</ptc.ui.call>
+  <ptc.ui.call_hint>Call · Hold to repeat. Underwater calls emit a pulse. Enable senses for bearings</ptc.ui.call_hint>
+  <ptc.ui.homing_hint>Homing Instinct · Sense your main submarine</ptc.ui.homing_hint>
+  <ptc.ui.light_hint>Toggle flashlight</ptc.ui.light_hint>
+  <ptc.ui.sonar_hint>Toggle handheld sonar panel</ptc.ui.sonar_hint>
+  <ptc.ui.roar_allies>Wild Roar · Also stuns allies</ptc.ui.roar_allies>
+  <ptc.ui.scooter_hint>Scooter · Hold Shift while swimming</ptc.ui.scooter_hint>
+  <ptc.ui.hydrophone>Hydrophone ×5</ptc.ui.hydrophone>
+  <ptc.ui.eavesdrop>Eavesdropping ×10</ptc.ui.eavesdrop>
+  <ptc.ui.loaded>Loaded · Single player campaign</ptc.ui.loaded>
+  <ptc.ui.duplicate_load>Duplicate crew identity. Load stopped.</ptc.ui.duplicate_load>
+  <ptc.ui.mismatch>Raptor species/job mismatch. Check the mod and backup.</ptc.ui.mismatch>
+  <ptc.ui.default_name>Raptor </ptc.ui.default_name>
+  <ptc.ui.leave_warning>These companions are still outside. Leaving them behind permanently removes them and their cargo from the crew.</ptc.ui.leave_warning>
+  <ptc.ui.away>Companions away</ptc.ui.away>
+  <ptc.ui.recall>Recall</ptc.ui.recall>
+  <ptc.ui.wait>Wait</ptc.ui.wait>
+  <ptc.ui.leave>Leave behind</ptc.ui.leave>
+  <ptc.ui.controller_blocked>Controller return blocked. Keeping the original until the socket clears.</ptc.ui.controller_blocked>
+  <ptc.ui.controller_missing>Tether missing controller prefab or reserved slot.</ptc.ui.controller_missing>
+  <ptc.ui.duplicate_tether>Duplicate tether ID. Quarantining the later device without issuing another controller.</ptc.ui.duplicate_tether>
+  <ptc.ui.duplicate_controller>Removed a duplicate controller with the same binding.</ptc.ui.duplicate_controller>
+  <ptc.ui.unpaired>Unpaired controller waiting for its device.</ptc.ui.unpaired>
+  <ptc.ui.restore_pending>Waiting for the original tether controller or crew member.</ptc.ui.restore_pending>
+  <ptc.ui.removed>Tether endpoint removed. Controller returned.</ptc.ui.removed>
+  <ptc.ui.mismatched_tether>Tether identities do not match the save. Disconnected.</ptc.ui.mismatched_tether>
+  <ptc.ui.extra_controller>Only one tether per person. Extra controller returned.</ptc.ui.extra_controller>
+  <ptc.ui.body_leaving>Body leaving the round. Controller returned.</ptc.ui.body_leaving>
+  <ptc.ui.length_hint>0.5 m per step, up to 2 m/s.</ptc.ui.length_hint>
+  <ptc.ui.reel>Reel in</ptc.ui.reel>
+  <ptc.ui.payout>Pay out</ptc.ui.payout>
+  <ptc.ui.blocked>Blocked</ptc.ui.blocked>
+  <ptc.ui.taut>Taut</ptc.ui.taut>
+  <ptc.ui.slack>Slack</ptc.ui.slack>
+  <ptc.ui.target>Target</ptc.ui.target>
+  <ptc.ui.paid_out>Paid out</ptc.ui.paid_out>
+  <ptc.ui.span>Span</ptc.ui.span>
+  <ptc.ui.carry_controller>Carry the controller directly. Returned to the tether.</ptc.ui.carry_controller>
+  <ptc.ui.move_closer>Move closer to an able human without another tether.</ptc.ui.move_closer>
+  <ptc.ui.physics_error>Tether physics failed. Line disabled. {0}</ptc.ui.physics_error>
+  <ptc.ui.endpoint_missing>Tether endpoint unavailable. Controller returned.</ptc.ui.endpoint_missing>
+  <ptc.ui.unsafe_span>Unsafe tether span or physics state. Controller returned.</ptc.ui.unsafe_span>
+  <ptc.ui.obstructed>Tether obstructed. Open the path, move closer or pay out cable.</ptc.ui.obstructed>
+</infotexts>

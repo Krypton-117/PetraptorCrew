@@ -1,0 +1,5 @@
+* -text
+*.cs diff=csharp
+*.png binary
+*.jpg binary
+*.ogg binary

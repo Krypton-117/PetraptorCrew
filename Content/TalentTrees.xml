@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TalentTrees>
+  <TalentTree jobidentifier="ptc_raptor">
+    <SubTree identifier="ptc_c" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="3">
+        <TalentOption identifier="ptc_c1" />
+        <TalentOption identifier="ptc_c2" />
+        <TalentOption identifier="ptc_c3" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="3">
+        <TalentOption identifier="ptc_c4" />
+        <TalentOption identifier="ptc_c5" />
+        <TalentOption identifier="ptc_c6" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="ptc_p" type="specialization" requires="ptc_c" blocks="ptc_g,ptc_e">
+      <TalentOptions>
+        <TalentOption identifier="ptc_p1" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_p2" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_p3" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_p4" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_p5" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_p6" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="ptc_g" type="specialization" requires="ptc_c" blocks="ptc_p,ptc_e">
+      <TalentOptions>
+        <TalentOption identifier="ptc_g1" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_g2" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_g3" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_g4" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_g5" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_g6" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="ptc_e" type="specialization" requires="ptc_c" blocks="ptc_p,ptc_g">
+      <TalentOptions>
+        <TalentOption identifier="ptc_e1" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_e2" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_e3" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_e4" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_e5" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="ptc_e6" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+</TalentTrees>

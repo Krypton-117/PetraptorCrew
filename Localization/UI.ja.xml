@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Japanese" nowhitespace="true" translatedname="日本語">
+  <ptc.ui.unavailable>この指示はラプターに出せません</ptc.ui.unavailable>
+  <ptc.ui.orders_title>ラプターへの指示</ptc.ui.orders_title>
+  <ptc.ui.memorial>追悼記録</ptc.ui.memorial>
+  <ptc.ui.select_obstacle>味方以外の破壊可能な障害物を選んでください</ptc.ui.select_obstacle>
+  <ptc.ui.select_target>この区域内の見える対象を選んでください</ptc.ui.select_target>
+  <ptc.ui.follow>追従</ptc.ui.follow>
+  <ptc.ui.hold>待機</ptc.ui.hold>
+  <ptc.ui.return>帰還</ptc.ui.return>
+  <ptc.ui.attack>攻撃</ptc.ui.attack>
+  <ptc.ui.goto>移動</ptc.ui.goto>
+  <ptc.ui.roam>自由行動</ptc.ui.roam>
+  <ptc.ui.guard>護衛</ptc.ui.guard>
+  <ptc.ui.patrol>巡回</ptc.ui.patrol>
+  <ptc.ui.eat>食事</ptc.ui.eat>
+  <ptc.ui.avoid>回避</ptc.ui.avoid>
+  <ptc.ui.breach>破壊</ptc.ui.breach>
+  <ptc.ui.passive>受動</ptc.ui.passive>
+  <ptc.ui.aggressive>積極</ptc.ui.aggressive>
+  <ptc.ui.defensive>防御</ptc.ui.defensive>
+  <ptc.ui.records_hint>クリックで経歴と追悼記録を切り替えます</ptc.ui.records_hint>
+  <ptc.ui.next>次へ</ptc.ui.next>
+  <ptc.ui.stance_hint>指示を変えずに交戦規則を切り替えます</ptc.ui.stance_hint>
+  <ptc.ui.breach_hint>指定した障害物のみ。味方の潜水艦は対象外</ptc.ui.breach_hint>
+  <ptc.ui.roar_hint>野性の咆哮は味方もスタンさせます</ptc.ui.roar_hint>
+  <ptc.ui.rally>集合</ptc.ui.rally>
+  <ptc.ui.withdraw>撤退</ptc.ui.withdraw>
+  <ptc.ui.pick_hint> · 左クリックで決定、右クリックかEscで取消</ptc.ui.pick_hint>
+  <ptc.ui.close>閉じる</ptc.ui.close>
+  <ptc.ui.escort_wait> · 引率待ち</ptc.ui.escort_wait>
+  <ptc.ui.combat_hint>　噛みつき、Shiftで頭突き。物をくわえた状態では陸上で蹴る</ptc.ui.combat_hint>
+  <ptc.ui.leader>追従先  ›  </ptc.ui.leader>
+  <ptc.ui.stance>交戦 · </ptc.ui.stance>
+  <ptc.ui.roar_locked>野性の咆哮 · 未習得</ptc.ui.roar_locked>
+  <ptc.ui.roar>野性の咆哮</ptc.ui.roar>
+  <ptc.ui.return_blocked>帰還経路が塞がれました。その場で待機します。</ptc.ui.return_blocked>
+  <ptc.ui.path_blocked>進路が塞がれたため停止しました。</ptc.ui.path_blocked>
+  <ptc.ui.juvenile>幼体</ptc.ui.juvenile>
+  <ptc.ui.subadult>亜成体</ptc.ui.subadult>
+  <ptc.ui.adult>成体</ptc.ui.adult>
+  <ptc.ui.prime>壮年</ptc.ui.prime>
+  <ptc.ui.veteran>古参</ptc.ui.veteran>
+  <ptc.ui.solo>単独</ptc.ui.solo>
+  <ptc.ui.pack_number>部隊 </ptc.ui.pack_number>
+  <ptc.ui.all>全員 ×</ptc.ui.all>
+  <ptc.ui.single>個別</ptc.ui.single>
+  <ptc.ui.in_memory>追悼 · </ptc.ui.in_memory>
+  <ptc.ui.transferred>引継ぎ</ptc.ui.transferred>
+  <ptc.ui.gift>贈呈</ptc.ui.gift>
+  <ptc.ui.hatched>孵化</ptc.ui.hatched>
+  <ptc.ui.recruited>加入</ptc.ui.recruited>
+  <ptc.ui.service>勤務 {0:0.0} 時間    航海 {1}    討伐 {2}    救助 {3}    発見 {4}</ptc.ui.service>
+  <ptc.ui.joined>加入時</ptc.ui.joined>
+  <ptc.ui.settlement>精算 {0} 回目</ptc.ui.settlement>
+  <ptc.ui.product_failed>ペットの生産物を確定できませんでした：</ptc.ui.product_failed>
+  <ptc.ui.torso>胴体 / 全身</ptc.ui.torso>
+  <ptc.ui.head>頭</ptc.ui.head>
+  <ptc.ui.left_leg>左脚</ptc.ui.left_leg>
+  <ptc.ui.right_leg>右脚</ptc.ui.right_leg>
+  <ptc.ui.tail>尾</ptc.ui.tail>
+  <ptc.ui.mouth>口</ptc.ui.mouth>
+  <ptc.ui.armor>装甲</ptc.ui.armor>
+  <ptc.ui.pack>背嚢</ptc.ui.pack>
+  <ptc.ui.collar>首輪</ptc.ui.collar>
+  <ptc.ui.tether>ロープ</ptc.ui.tether>
+  <ptc.ui.orders>指示</ptc.ui.orders>
+  <ptc.ui.records>ラプターへの指示 · 部隊と経歴</ptc.ui.records>
+  <ptc.ui.sense>感覚</ptc.ui.sense>
+  <ptc.ui.sense_hint>陸上では10 m以内の隠れた生物だけを赤く熱感知。水中では音と反響の方向を画面の端だけに表示します</ptc.ui.sense_hint>
+  <ptc.ui.call>鳴く</ptc.ui.call>
+  <ptc.ui.call_hint>長押しで繰り返し鳴きます。水中ではパルスを発し、感覚を有効にすると方向が見えます</ptc.ui.call_hint>
+  <ptc.ui.homing_hint>帰巣本能 · 母艦の方角を感知</ptc.ui.homing_hint>
+  <ptc.ui.light_hint>懐中電灯の切替</ptc.ui.light_hint>
+  <ptc.ui.sonar_hint>携帯ソナー画面の切替</ptc.ui.sonar_hint>
+  <ptc.ui.roar_allies>野性の咆哮 · 味方にもスタン効果</ptc.ui.roar_allies>
+  <ptc.ui.scooter_hint>スクーター · 遊泳中にShift長押し</ptc.ui.scooter_hint>
+  <ptc.ui.hydrophone>水中聴音 ×5</ptc.ui.hydrophone>
+  <ptc.ui.eavesdrop>聞き耳 ×10</ptc.ui.eavesdrop>
+  <ptc.ui.loaded>読込完了 · シングルプレイのキャンペーン</ptc.ui.loaded>
+  <ptc.ui.duplicate_load>船員IDが重複しているため、読み込みを中止しました。</ptc.ui.duplicate_load>
+  <ptc.ui.mismatch>ラプターの種と職業が一致しません。MODとバックアップを確認してください。</ptc.ui.mismatch>
+  <ptc.ui.default_name>ラプター </ptc.ui.default_name>
+  <ptc.ui.leave_warning>船外に仲間がいます。置き去りにすると、その仲間と荷物は永久に失われます。</ptc.ui.leave_warning>
+  <ptc.ui.away>未帰還の仲間</ptc.ui.away>
+  <ptc.ui.recall>呼び戻す</ptc.ui.recall>
+  <ptc.ui.wait>待つ</ptc.ui.wait>
+  <ptc.ui.leave>置き去り</ptc.ui.leave>
+  <ptc.ui.controller_blocked>操作器を戻せません。空きができるまで元の操作器を保持します。</ptc.ui.controller_blocked>
+  <ptc.ui.controller_missing>ロープの操作器の定義または専用の空き枠がありません。</ptc.ui.controller_missing>
+  <ptc.ui.duplicate_tether>ロープIDが重複しています。後の装置を隔離し、操作器は再発行しません。</ptc.ui.duplicate_tether>
+  <ptc.ui.duplicate_controller>同じ紐付けの重複した操作器を削除しました。</ptc.ui.duplicate_controller>
+  <ptc.ui.unpaired>未接続の操作器は対応する装置を待っています。</ptc.ui.unpaired>
+  <ptc.ui.restore_pending>元の操作器または船員の復帰を待っています。</ptc.ui.restore_pending>
+  <ptc.ui.removed>接続先がなくなったため操作器を戻しました。</ptc.ui.removed>
+  <ptc.ui.mismatched_tether>ロープのIDがセーブデータと一致しないため切断しました。</ptc.ui.mismatched_tether>
+  <ptc.ui.extra_controller>ロープは一人一本までです。余分な操作器を戻しました。</ptc.ui.extra_controller>
+  <ptc.ui.body_leaving>対象がラウンドを離れたため操作器を戻しました。</ptc.ui.body_leaving>
+  <ptc.ui.length_hint>一段階0.5 m、毎秒最大2 mまで。</ptc.ui.length_hint>
+  <ptc.ui.reel>巻き取る</ptc.ui.reel>
+  <ptc.ui.payout>繰り出す</ptc.ui.payout>
+  <ptc.ui.blocked>障害物</ptc.ui.blocked>
+  <ptc.ui.taut>緊張</ptc.ui.taut>
+  <ptc.ui.slack>緩み</ptc.ui.slack>
+  <ptc.ui.target>目標</ptc.ui.target>
+  <ptc.ui.paid_out>繰出長</ptc.ui.paid_out>
+  <ptc.ui.span>距離</ptc.ui.span>
+  <ptc.ui.carry_controller>操作器は直接携帯してください。ロープに戻しました。</ptc.ui.carry_controller>
+  <ptc.ui.move_closer>他のロープに接続していない、行動可能な人間に近づいてください。</ptc.ui.move_closer>
+  <ptc.ui.physics_error>ロープの物理計算に失敗したため無効にしました。{0}</ptc.ui.physics_error>
+  <ptc.ui.endpoint_missing>接続先が使えないため操作器を戻しました。</ptc.ui.endpoint_missing>
+  <ptc.ui.unsafe_span>ロープの距離か物理状態が異常なため操作器を戻しました。</ptc.ui.unsafe_span>
+  <ptc.ui.obstructed>ロープが引っかかり巻き取りを停止しました。経路を開くか、近づくか、ロープを緩めてください。</ptc.ui.obstructed>
+</infotexts>

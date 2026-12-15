@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Russian" translatedname="Русский" nowhitespace="false">
+  <JobName.ptc_raptor>Раптор в экипаже</JobName.ptc_raptor>
+  <JobDescription.ptc_raptor>Спутник, которому можно поручить охрану, перевозку грузов и спасение экипажа на глубине.</JobDescription.ptc_raptor>
+  <entitydescription.petraptoregg>В медицинском фабрикаторе соедините яйцо грязевого раптора со скоплением дементонита. Вставьте физраствор и дождитесь вылупления.</entitydescription.petraptoregg>
+  <talenttree.ptc_c>Основы</talenttree.ptc_c>
+  <talenttree.ptc_p>Хищник</talenttree.ptc_p>
+  <talenttree.ptc_g>Защитник</talenttree.ptc_g>
+  <talenttree.ptc_e>Странник</talenttree.ptc_e>
+  <talentname.ptc_c1>Крепкое тело</talentname.ptc_c1>
+  <talentdescription.ptc_c1>Максимальное здоровье увеличено на 25.</talentdescription.ptc_c1>
+  <talentname.ptc_c2>Лёгкий шаг</talentname.ptc_c2>
+  <talentdescription.ptc_c2>Скорость на суше и в воде выше на 10%.</talentdescription.ptc_c2>
+  <talentname.ptc_c3>Любознательность</talentname.ptc_c3>
+  <talentdescription.ptc_c3>На 20% больше опыта за задания. Не влияет на награды и медали.</talentdescription.ptc_c3>
+  <talentname.ptc_c4>Регенерация</talentname.ptc_c4>
+  <talentdescription.ptc_c4>Восстанавливает суммарно 0.15 здоровья в секунду при укусах, порезах, ушибах, огнестрельных ранениях и травмах глубоких тканей. Снижает силу кровотечения на 0.1 в секунду.</talentdescription.ptc_c4>
+  <talentname.ptc_c5>Стальные нервы</talentname.ptc_c5>
+  <talentdescription.ptc_c5>Время оглушения сокращено на 40%.</talentdescription.ptc_c5>
+  <talentname.ptc_c6>В ногу</talentname.ptc_c6>
+  <talentdescription.ptc_c6>При следовании за назначенным членом экипажа скорость выше на 10%.</talentdescription.ptc_c6>
+  <talentname.ptc_p1>Острые клыки</talentname.ptc_p1>
+  <talentdescription.ptc_p1>Прямые атаки в ближнем бою наносят на 25% больше урона от укусов и кровотечения.</talentdescription.ptc_p1>
+  <talentname.ptc_p2>Охотничий инстинкт</talentname.ptc_p2>
+  <talentdescription.ptc_p2>Время восстановления естественных атак ближнего боя сокращено на 20%.</talentdescription.ptc_p2>
+  <talentname.ptc_p3>Кровавый пир</talentname.ptc_p3>
+  <talentdescription.ptc_p3>Поедая труп органического существа в пасти, восстанавливает до 5% максимального здоровья. На один труп приходится до четырёх лечебных укусов для всех. Сначала лечит кровотечение, затем укусы, порезы, ушибы и травмы органов.</talentdescription.ptc_p3>
+  <talentname.ptc_p4>Бешенство</talentname.ptc_p4>
+  <talentdescription.ptc_p4>Каждое попадание по живому врагу повышает скорость ближних атак на 5%. До пяти зарядов. Все пропадают через 15 секунд без попаданий.</talentdescription.ptc_p4>
+  <talentname.ptc_p5>Высший хищник</talentname.ptc_p5>
+  <talentdescription.ptc_p5>На 25% больше прямого урона в ближнем бою по живым органическим врагам. Скорость быстрого плавания выше на 15%.</talentdescription.ptc_p5>
+  <talentname.ptc_p6>Дикий рёв</talentname.ptc_p6>
+  <talentdescription.ptc_p6>Оглушает остальных живых органических существ в радиусе 6 м на 3 секунды, включая союзников. Сплошные стены защищают от рёва. Учитывается сопротивление оглушению. Перезарядка 45 секунд.</talentdescription.ptc_p6>
+  <talentname.ptc_g1>Толстая шкура</talentname.ptc_g1>
+  <talentdescription.ptc_g1>Снижает коэффициент разрушения природного панциря на 50%.</talentdescription.ptc_g1>
+  <talentname.ptc_g2>Несгибаемость</talentname.ptc_g2>
+  <talentdescription.ptc_g2>Максимальное здоровье увеличено на 50.</talentdescription.ptc_g2>
+  <talentname.ptc_g3>Верный страж</talentname.ptc_g3>
+  <talentdescription.ptc_g3>В первую очередь атакует тех, кто угрожает ведущему. При его защите в пределах 5 м сопротивление физическому урону повышается ещё на 15%.</talentdescription.ptc_g3>
+  <talentname.ptc_g4>Стайная охота</talentname.ptc_g4>
+  <talentdescription.ptc_g4>Пока раптор жив, экипаж наносит диким существам на 15% больше прямого урона, в том числе из управляемых турелей. Эффект не суммируется.</talentdescription.ptc_g4>
+  <talentname.ptc_g5>Покой глубин</talentname.ptc_g5>
+  <talentdescription.ptc_g5>Пока раптор жив, экипаж получает 50% сопротивления психозу. Не лечит симптомы и не суммируется.</talentdescription.ptc_g5>
+  <talentname.ptc_g6>Последний рубеж</talentname.ptc_g6>
+  <talentdescription.ptc_g6>Привлекает внимание врагов до потери сознания или предсмертного состояния. Запас здоровья ниже нуля увеличен вчетверо. Максимум здоровья не меняется.</talentdescription.ptc_g6>
+  <talentname.ptc_e1>Обтекаемая форма</talentname.ptc_e1>
+  <talentdescription.ptc_e1>Скорость плавания выше на 20%, влияние течений слабее на 50%.</talentdescription.ptc_e1>
+  <talentname.ptc_e2>Чувство дома</talentname.ptc_e2>
+  <talentdescription.ptc_e2>Включает синюю метку направления к основной подлодке на любом расстоянии. Не требует снаряжения или энергии.</talentdescription.ptc_e2>
+  <talentname.ptc_e3>Мнимая смерть</talentname.ptc_e3>
+  <talentdescription.ptc_e3>Оставайтесь в расслабленном состоянии 2 секунды, чтобы враги потеряли интерес, пока вы не встанете. Атаки и опасности по-прежнему наносят урон.</talentdescription.ptc_e3>
+  <talentname.ptc_e4>Экономия энергии</talentname.ptc_e4>
+  <talentdescription.ptc_e4>Фонарь, ручной сонар и подводный скутер в тактическом ошейнике расходуют на 50% меньше энергии.</talentdescription.ptc_e4>
+  <talentname.ptc_e5>Спасатель глубин</talentname.ptc_e5>
+  <talentdescription.ptc_e5>На 50% снижает дополнительное сопротивление при буксировке члена экипажа. Сопротивление оглушению выше на 20%. Натяжение троса сохраняется.</talentdescription.ptc_e5>
+  <talentname.ptc_e6>Зов родни</talentname.ptc_e6>
+  <talentdescription.ptc_e6>Пока раптор жив, дикие грязевые рапторы и экипаж дружелюбны друг к другу. На провокацию могут ответить атакой.</talentdescription.ptc_e6>
+</infotexts>

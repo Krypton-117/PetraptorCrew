@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Talents>
+  <Talent identifier="ptc_c1">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="0,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c1" />
+  </Talent>
+  <Talent identifier="ptc_c2">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="1,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c2" />
+  </Talent>
+  <Talent identifier="ptc_c3">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="2,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c3" />
+    <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.2" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="ptc_c4">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="3,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c4" />
+  </Talent>
+  <Talent identifier="ptc_c5">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="4,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c5" />
+  </Talent>
+  <Talent identifier="ptc_c6">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="5,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_c6" />
+  </Talent>
+  <Talent identifier="ptc_p1">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="0,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p1" />
+  </Talent>
+  <Talent identifier="ptc_p2">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="1,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p2" />
+  </Talent>
+  <Talent identifier="ptc_p3">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="2,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p3" />
+  </Talent>
+  <Talent identifier="ptc_p4">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="3,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p4" />
+  </Talent>
+  <Talent identifier="ptc_p5">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="4,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p5" />
+  </Talent>
+  <Talent identifier="ptc_p6">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="5,1" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_p6" />
+  </Talent>
+  <Talent identifier="ptc_g1">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="0,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g1" />
+  </Talent>
+  <Talent identifier="ptc_g2">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="1,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g2" />
+  </Talent>
+  <Talent identifier="ptc_g3">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="2,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g3" />
+  </Talent>
+  <Talent identifier="ptc_g4">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="3,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g4" />
+  </Talent>
+  <Talent identifier="ptc_g5">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="4,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g5" />
+  </Talent>
+  <Talent identifier="ptc_g6">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="5,2" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_g6" />
+  </Talent>
+  <Talent identifier="ptc_e1">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="0,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e1" />
+  </Talent>
+  <Talent identifier="ptc_e2">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="1,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e2" />
+  </Talent>
+  <Talent identifier="ptc_e3">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="2,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e3" />
+  </Talent>
+  <Talent identifier="ptc_e4">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="3,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e4" />
+  </Talent>
+  <Talent identifier="ptc_e5">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="4,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e5" />
+  </Talent>
+  <Talent identifier="ptc_e6">
+    <Icon texture="%ModDir%/Assets/Skills.png" sheetindex="5,3" sheetelementsize="128,128" />
+    <Description tag="talentdescription.ptc_e6" />
+  </Talent>
+</Talents>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <entityname.ptc_armor>Bio-Shell Reinforcement Armor</entityname.ptc_armor>
+  <entitydescription.ptc_armor>Living fibers reduce shell break coefficient by 80%. Resists 20% organ damage, 50% stun and direct electric shocks. The independent ram stays functional after head shell loss. No extra physical resistance.</entitydescription.ptc_armor>
+  <entityname.ptc_pack>Petraptor Pack</entityname.ptc_pack>
+  <entitydescription.ptc_pack>Holds 20 stacks plus one crate in each of the last two slots. Cargo stays inside when removed.</entitydescription.ptc_pack>
+  <entityname.ptc_collar>Tactical Collar</entityname.ptc_collar>
+  <entitydescription.ptc_collar>Mount a flashlight, handheld sonar and underwater scooter in that order. Supply each device and its own battery separately. Use the icons to toggle the light and sonar panel. Hold Run underwater for thrust. Fast swimming still works on an empty battery.</entitydescription.ptc_collar>
+  <entityname.ptc_tether>Petraptor Tether</entityname.ptc_tether>
+  <entitydescription.ptc_tether>A conscious human must fit the tether. Take its paired controller and keep it in a personal slot to stay connected, even when switching tools. Hold the controller to adjust length. The socket accepts only the paired controller.</entitydescription.ptc_tether>
+  <entityname.ptc_controller>Tether Controller</entityname.ptc_controller>
+  <entitydescription.ptc_controller>Carry directly on a human to stay tethered. Hold to adjust length. Drop to disconnect and return this controller to its tether. Requires no battery. Cannot be crafted separately, sold or deconstructed.</entitydescription.ptc_controller>
+</infotexts>

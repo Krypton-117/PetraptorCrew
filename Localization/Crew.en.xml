@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="English" translatedname="English">
+  <JobName.ptc_raptor>Raptor crew</JobName.ptc_raptor>
+  <JobDescription.ptc_raptor>A nonhuman companion for escort, cargo transport and deep-sea rescue.</JobDescription.ptc_raptor>
+  <entitydescription.petraptoregg>Use the medical fabricator recipe with a mudraptor egg and dementonite. Insert saline and wait for the egg to grow.</entitydescription.petraptoregg>
+  <talenttree.ptc_c>Core</talenttree.ptc_c>
+  <talenttree.ptc_p>Predator</talenttree.ptc_p>
+  <talenttree.ptc_g>Guardian</talenttree.ptc_g>
+  <talenttree.ptc_e>Nomad</talenttree.ptc_e>
+  <talentname.ptc_c1>Sturdy Frame</talentname.ptc_c1>
+  <talentdescription.ptc_c1>Gain 25 maximum vitality.</talentdescription.ptc_c1>
+  <talentname.ptc_c2>Light Feet</talentname.ptc_c2>
+  <talentdescription.ptc_c2>Move 10% faster on land and in water.</talentdescription.ptc_c2>
+  <talentname.ptc_c3>Inquisitive</talentname.ptc_c3>
+  <talentdescription.ptc_c3>Earn 20% more mission XP. Commendations and medals are unaffected.</talentdescription.ptc_c3>
+  <talentname.ptc_c4>Rapid Healing</talentname.ptc_c4>
+  <talentdescription.ptc_c4>Heal a total of 0.15 vitality per second across bites, cuts, blunt trauma, gunshots and deep tissue injuries. Reduce bleeding by 0.1 strength per second.</talentdescription.ptc_c4>
+  <talentname.ptc_c5>Steady Nerves</talentname.ptc_c5>
+  <talentdescription.ptc_c5>Reduce stun duration by 40%.</talentdescription.ptc_c5>
+  <talentname.ptc_c6>In Step</talentname.ptc_c6>
+  <talentdescription.ptc_c6>Move 10% faster while following an assigned crew member.</talentdescription.ptc_c6>
+  <talentname.ptc_p1>Keen Fangs</talentname.ptc_p1>
+  <talentdescription.ptc_p1>Direct melee attacks inflict 25% more bite damage and bleeding.</talentdescription.ptc_p1>
+  <talentname.ptc_p2>Hunting Instinct</talentname.ptc_p2>
+  <talentdescription.ptc_p2>Reduce native melee cooldowns by 20%.</talentdescription.ptc_p2>
+  <talentname.ptc_p3>Blood Feast</talentname.ptc_p3>
+  <talentdescription.ptc_p3>Feed on a held organic corpse to heal up to 5% of your maximum vitality. Shared limit of four effective bites per body. Only bites, cuts, blunt trauma, bleeding and organ damage qualify. Bleeding is treated first.</talentdescription.ptc_p3>
+  <talentname.ptc_p4>Frenzy</talentname.ptc_p4>
+  <talentdescription.ptc_p4>Gain 5% melee attack speed per hit on a living enemy. Up to five stacks, all lost after 15 seconds without a hit.</talentdescription.ptc_p4>
+  <talentname.ptc_p5>Apex Predator</talentname.ptc_p5>
+  <talentdescription.ptc_p5>Gain 25% direct melee damage against living organic enemies and 15% fast swim speed.</talentdescription.ptc_p5>
+  <talentname.ptc_p6>Wild Roar</talentname.ptc_p6>
+  <talentdescription.ptc_p6>Stun other living organic creatures within 6 m for 3 seconds, including allies. Solid walls block the effect. Respects stun resistance. Cooldown 45 seconds.</talentdescription.ptc_p6>
+  <talentname.ptc_g1>Thick Hide</talentname.ptc_g1>
+  <talentdescription.ptc_g1>Reduce the natural shell break coefficient by 50%.</talentdescription.ptc_g1>
+  <talentname.ptc_g2>Unyielding</talentname.ptc_g2>
+  <talentdescription.ptc_g2>Gain 50 maximum vitality.</talentdescription.ptc_g2>
+  <talentname.ptc_g3>Loyal Guard</talentname.ptc_g3>
+  <talentdescription.ptc_g3>Prioritize threats to your leader. Gain an additional 15% physical resistance while defending them within 5 m.</talentdescription.ptc_g3>
+  <talentname.ptc_g4>Pack Hunt</talentname.ptc_g4>
+  <talentdescription.ptc_g4>While alive, the crew deals 15% more direct damage to wildlife, including crew-fired turrets. Does not stack.</talentdescription.ptc_g4>
+  <talentname.ptc_g5>Comfort of the Deep</talentname.ptc_g5>
+  <talentdescription.ptc_g5>While alive, provide 50% psychosis resistance to your crew. Does not cure existing symptoms or stack.</talentdescription.ptc_g5>
+  <talentname.ptc_g6>Last Stand</talentname.ptc_g6>
+  <talentdescription.ptc_g6>Become a higher priority for hostile creatures until unconscious or dying. Quadruple the negative vitality range without raising positive vitality.</talentdescription.ptc_g6>
+  <talentname.ptc_e1>Hydrodynamic Adaptation</talentname.ptc_e1>
+  <talentdescription.ptc_e1>Swim 20% faster. Currents affect you 50% less.</talentdescription.ptc_e1>
+  <talentname.ptc_e2>Homing Instinct</talentname.ptc_e2>
+  <talentdescription.ptc_e2>Toggle a blue sense of your main submarine at any distance. No equipment or power required.</talentdescription.ptc_e2>
+  <talentname.ptc_e3>Feign Death</talentname.ptc_e3>
+  <talentdescription.ptc_e3>Hold ragdoll for 2 continuous seconds to lose enemy attention until you get up. Incoming hits and hazards still hurt.</talentdescription.ptc_e3>
+  <talentname.ptc_e4>Energy Efficiency</talentname.ptc_e4>
+  <talentdescription.ptc_e4>The flashlight, handheld sonar and underwater scooter in your tactical collar use 50% less battery power.</talentdescription.ptc_e4>
+  <talentname.ptc_e5>Abyssal Rescue</talentname.ptc_e5>
+  <talentdescription.ptc_e5>Reduce the extra drag of towing a crewmate by 50%. Gain 20% stun resistance. Tether tension still applies.</talentdescription.ptc_e5>
+  <talentname.ptc_e6>Kinship Resonance</talentname.ptc_e6>
+  <talentdescription.ptc_e6>While alive, keep wild mudraptors and your crew mutually friendly. Provocation can still trigger retaliation.</talentdescription.ptc_e6>
+</infotexts>

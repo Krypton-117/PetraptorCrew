@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item identifier="ptc_armor" category="Equipment" tags="mediumitem,ptc_gear" scale="0.48" maxstacksize="1" impactsoundtag="impact_metal_heavy">
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <RequiredSkill identifier="mechanical" level="60" />
+      <RequiredItem identifier="organicfiber" amount="5" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="4" />
+    </Fabricate>
+    <Deconstruct time="30">
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="titaniumaluminiumalloy" amount="2" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Gear.png" sourcerect="0,0,128,128" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Gear.png" sourcerect="0,0,128,128" origin="0.5,0.5" depth="0.55" />
+    <Body width="106" height="78" density="15" />
+    <Pickable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect" />
+  </Item>
+  <Item identifier="ptc_pack" category="Equipment" tags="mediumitem,mobilecontainer,largemobilecontainer,ptc_gear" scale="0.48" maxstacksize="1" showcontentsintooltip="true" impactsoundtag="impact_soft">
+    <Fabricate suitablefabricators="fabricator" requiredtime="30">
+      <RequiredSkill identifier="mechanical" level="40" />
+      <RequiredItem identifier="organicfiber" amount="4" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="aluminium" amount="2" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="plastic" />
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Gear.png" sourcerect="128,0,128,128" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Gear.png" sourcerect="128,0,128,128" origin="0.5,0.5" depth="0.55" />
+    <Body width="102" height="88" density="10" />
+    <Pickable slots="Any,Bag" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="20" slotsperrow="5" maxstacksize="32" hideitems="true" canbeselected="false">
+      <Containable items="smallitem,mediumitem" excludeditems="ptc_pack,crate,largemobilecontainer,cargoscooter" />
+      <SubContainer capacity="2" maxstacksize="1">
+        <Containable items="crate" />
+      </SubContainer>
+      <SlotIcon slotindex="20" texture="Content/Items/Containers/containers.png" sourcerect="407,376,152,89" origin="0.5,0.5" />
+      <SlotIcon slotindex="21" texture="Content/Items/Containers/containers.png" sourcerect="407,376,152,89" origin="0.5,0.5" />
+    </ItemContainer>
+  </Item>
+  <Item identifier="ptc_collar" category="Equipment" tags="smallitem,ptc_gear" scale="0.34" maxstacksize="1" showcontentsintooltip="true" impactsoundtag="impact_soft">
+    <Fabricate suitablefabricators="fabricator" requiredtime="30">
+      <RequiredSkill identifier="mechanical" level="40" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+      <RequiredItem identifier="plastic" amount="2" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="organicfiber" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Gear.png" sourcerect="256,0,128,128" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Gear.png" sourcerect="256,0,128,128" origin="0.5,0.5" depth="0.55" />
+    <Body width="106" height="56" density="10" />
+    <Pickable slots="Any,Headset" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" slotsperrow="3" maxstacksize="1" hideitems="true" canbeselected="false">
+      <Containable items="flashlight" />
+      <SubContainer capacity="1" maxstacksize="1"><Containable items="handheldsonar" /></SubContainer>
+      <SubContainer capacity="1" maxstacksize="1"><Containable items="underwaterscooter" /></SubContainer>
+      <SlotIcon slotindex="0" texture="Content/Items/InventoryIconAtlas.png" sourcerect="704,320,64,64" />
+      <SlotIcon slotindex="1" texture="Content/Items/InventoryIconAtlas.png" sourcerect="64,0,64,64" />
+      <SlotIcon slotindex="2" texture="Content/Items/InventoryIconAtlas.png" sourcerect="256,128,67,62" />
+    </ItemContainer>
+  </Item>
+  <Item identifier="ptc_tether" category="Equipment" tags="smallitem,ptc_gear" scale="0.35" maxstacksize="1" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="organicfiber" amount="3" />
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="rubber" />
+    </Fabricate>
+    <Deconstruct time="10"><Item identifier="organicfiber" /></Deconstruct>
+    <InventoryIcon texture="%ModDir%/Assets/Gear.png" sourcerect="384,0,128,128" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Gear.png" sourcerect="384,0,128,128" origin="0.5,0.5" depth="0.55" />
+    <Body width="92" height="75" density="14" />
+    <Pickable slots="Any,Card" msg="ItemMsgPickUpSelect" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" canbeselected="false">
+      <Containable items="ptc_controller" />
+      <SlotIcon slotindex="0" texture="%ModDir%/Assets/Gear.png" sourcerect="512,0,128,128" origin="0.5,0.5" />
+    </ItemContainer>
+  </Item>
+  <Item identifier="ptc_controller" category="Equipment" tags="ptc_control,donttakeitems" scale="0.25" maxstacksize="1" hideinmenus="true" impactsoundtag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Assets/Gear.png" sourcerect="512,0,128,128" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Assets/Gear.png" sourcerect="512,0,128,128" origin="0.5,0.5" depth="0.55" />
+    <Body width="74" height="94" density="14" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="-10,-10" aimable="false" msg="ItemMsgPickUpSelect" />
+  </Item>
+</Items>

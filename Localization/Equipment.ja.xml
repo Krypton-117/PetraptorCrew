@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Japanese" nowhitespace="true" translatedname="日本語">
+  <entityname.ptc_armor>生体甲殻強化装甲</entityname.ptc_armor>
+  <entitydescription.ptc_armor>生体繊維で甲殻の剥離係数を80%低下させる。臓器損傷耐性20%、スタン耐性50%。直接の感電を無効化。頭部の甲殻を失っても突進できる。通常の物理耐性は変わらない。</entitydescription.ptc_armor>
+  <entityname.ptc_pack>ラプター用背嚢</entityname.ptc_pack>
+  <entitydescription.ptc_pack>20枠に加え、最後の二枠にそれぞれ木箱を一つ収納できる。外しても荷物は中に残る。</entitydescription.ptc_pack>
+  <entityname.ptc_collar>戦術首輪</entityname.ptc_collar>
+  <entitydescription.ptc_collar>懐中電灯、携帯ソナー、水中スクーターの順に取り付ける。機器と電池は別途必要。アイコンで照明とソナー画面を切り替える。水中でダッシュを長押しすると加速する。電池切れでも高速遊泳は可能。</entitydescription.ptc_collar>
+  <entityname.ptc_tether>ラプター用ロープ</entityname.ptc_tether>
+  <entitydescription.ptc_tether>意識のある人間が取り付ける。対応する操作器を個人スロットに入れれば、道具を持ち替えても接続を維持できる。手に持って長さを調整する。専用スロットには対になる操作器のみ戻せる。</entitydescription.ptc_tether>
+  <entityname.ptc_controller>ロープ操作器</entityname.ptc_controller>
+  <entitydescription.ptc_controller>人間が直接携帯して接続を維持する。手に持って長さを調整。落とすと接続が切れ、ロープに戻る。電池不要。単体製作、売却、分解はできない。</entitydescription.ptc_controller>
+</infotexts>

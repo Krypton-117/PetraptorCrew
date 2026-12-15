@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <entityname.ptc_armor>Броня для укрепления панциря</entityname.ptc_armor>
+  <entitydescription.ptc_armor>Живые волокна снижают коэффициент разрушения панциря на 80%. Сопротивление травмам органов 20%, оглушению 50%. Защищает от прямого удара током. Таран работает даже после потери головной пластины. Обычный физический урон не снижает.</entitydescription.ptc_armor>
+  <entityname.ptc_pack>Вьюк раптора</entityname.ptc_pack>
+  <entitydescription.ptc_pack>20 ячеек для стопок и ещё две для ящиков, по одному в каждой. При снятии вьюка груз остаётся внутри.</entitydescription.ptc_pack>
+  <entityname.ptc_collar>Тактический ошейник</entityname.ptc_collar>
+  <entitydescription.ptc_collar>Установите по порядку фонарь, ручной сонар и подводный скутер. Каждому прибору нужна своя батарея. Значки переключают свет и панель сонара. Под водой удерживайте бег для ускорения. Быстро плавать можно и с пустой батареей.</entitydescription.ptc_collar>
+  <entityname.ptc_tether>Трос раптора</entityname.ptc_tether>
+  <entitydescription.ptc_tether>Крепится человеком в сознании. Держите парный пульт в личной ячейке, чтобы соединение сохранялось при смене инструментов. Возьмите пульт в руки для регулировки длины. В гнездо подходит только парный пульт.</entitydescription.ptc_tether>
+  <entityname.ptc_controller>Пульт троса</entityname.ptc_controller>
+  <entitydescription.ptc_controller>Носите прямо в инвентаре человека. Возьмите в руки для регулировки длины. При сбросе связь разрывается и пульт возвращается к тросу. Не требует батареи. Нельзя изготовить отдельно, продать или разобрать.</entitydescription.ptc_controller>
+</infotexts>

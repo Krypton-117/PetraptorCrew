@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<contentpackage name="Petraptor Crew | 迅猛龙船员" corepackage="false" modversion="1.2.5" gameversion="1.15.38.1">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+  <Text file="%ModDir%/Localization/Crew.en.xml" />
+  <Text file="%ModDir%/Localization/Equipment.en.xml" />
+  <Text file="%ModDir%/Localization/UI.en.xml" />
+  <Text file="%ModDir%/Localization/Crew.zh.xml" />
+  <Text file="%ModDir%/Localization/Equipment.zh.xml" />
+  <Text file="%ModDir%/Localization/UI.zh.xml" />
+  <Text file="%ModDir%/Localization/Crew.zhTW.xml" />
+  <Text file="%ModDir%/Localization/Equipment.zhTW.xml" />
+  <Text file="%ModDir%/Localization/UI.zhTW.xml" />
+  <Text file="%ModDir%/Localization/Crew.ja.xml" />
+  <Text file="%ModDir%/Localization/Equipment.ja.xml" />
+  <Text file="%ModDir%/Localization/UI.ja.xml" />
+  <Text file="%ModDir%/Localization/Crew.ru.xml" />
+  <Text file="%ModDir%/Localization/Equipment.ru.xml" />
+  <Text file="%ModDir%/Localization/UI.ru.xml" />
+  <Character file="%ModDir%/Content/ptc_subadult.xml" />
+  <Character file="%ModDir%/Content/ptc_adult.xml" />
+  <Character file="%ModDir%/Content/ptc_prime.xml" />
+  <Character file="%ModDir%/Content/ptc_veteran.xml" />
+  <Jobs file="%ModDir%/Content/Jobs.xml" />
+  <Item file="%ModDir%/Content/Equipment.xml" />
+  <Talents file="%ModDir%/Content/Talents.xml" />
+  <TalentTrees file="%ModDir%/Content/TalentTrees.xml" />
+</contentpackage>

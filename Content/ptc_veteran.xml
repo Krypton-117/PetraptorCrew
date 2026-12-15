@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="Mudraptor" speciesname="ptc_veteran" speciestranslationoverride="Mudraptor_pet" group="human" texture="Content/Characters/Variants/Mudraptor_veteran/Mudraptor_veteran.png" eatingspeed="15">
+  <health vitality="300" usehealthwindow="true" poisonvulnerability="0.7" />
+  <ragdoll scalemultiplier="1.375" impacttolerance="60" />
+  <attack damagemultiplier="2" rangemultiplier="1.375" impactmultiplier="2" />
+  <animations folder="Content/Characters/Variants/Mudraptor_veteran/Animations/" />
+  <Inventory slots="Any,Any,Any,Any,RightHand,LeftHand,OuterClothes,Bag,Headset,Card" accessiblewhenalive="true" accessiblebyowner="true" />
+  <ai canopendoors="true" enforceaggressivebehaviorformissions="false" combatstrength="490" sight="1.5" hearing="1.5">
+    <target tag="tigerthresher" state="Aggressive" priority="100" reactdistance="2000" />
+    <petbehavior maxhappiness="100" unhappythreshold="50" happythreshold="80" happinessdecreaserate="0" hungerincreaserate="0" playforce="6">
+      <eat tag="monsterfood" ignorecontained="true" requiredhunger="10-100" hunger="-50" happiness="5" priority="80" />
+      <eat tag="dead" requiredhunger="10-100" hunger="-100" happiness="10" priority="80" />
+      <itemproduction rate="0.0015" invhungerrate="0.002" requiredhunger="0-30"><item identifier="poop" commonness="100" /></itemproduction>
+      <itemproduction rate="0.0015" requiredhappiness="80-100" requiredhunger="0-30"><item identifier="smallmudraptoregg" commonness="30" /><item identifier="" commonness="70" /></itemproduction>
+    </petbehavior>
+  </ai>
+</Charactervariant>

@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Simplified Chinese" nowhitespace="true" translatedname="中文(简体)">
+  <ptc.ui.unavailable>该指令不适用于迅猛龙</ptc.ui.unavailable>
+  <ptc.ui.orders_title>迅猛龙指令</ptc.ui.orders_title>
+  <ptc.ui.memorial>阵亡纪念</ptc.ui.memorial>
+  <ptc.ui.select_obstacle>请指定可破拆的非己方障碍</ptc.ui.select_obstacle>
+  <ptc.ui.select_target>请指向本区域可见的有效目标</ptc.ui.select_target>
+  <ptc.ui.follow>跟随</ptc.ui.follow>
+  <ptc.ui.hold>待命</ptc.ui.hold>
+  <ptc.ui.return>返航</ptc.ui.return>
+  <ptc.ui.attack>攻击</ptc.ui.attack>
+  <ptc.ui.goto>前往</ptc.ui.goto>
+  <ptc.ui.roam>自由活动</ptc.ui.roam>
+  <ptc.ui.guard>保护</ptc.ui.guard>
+  <ptc.ui.patrol>巡逻</ptc.ui.patrol>
+  <ptc.ui.eat>进食</ptc.ui.eat>
+  <ptc.ui.avoid>回避</ptc.ui.avoid>
+  <ptc.ui.breach>破拆</ptc.ui.breach>
+  <ptc.ui.passive>被动</ptc.ui.passive>
+  <ptc.ui.aggressive>主动</ptc.ui.aggressive>
+  <ptc.ui.defensive>防御</ptc.ui.defensive>
+  <ptc.ui.records_hint>点击依次查看生涯和阵亡纪念</ptc.ui.records_hint>
+  <ptc.ui.next>换龙</ptc.ui.next>
+  <ptc.ui.stance_hint>切换交战规则，不改变行动指令</ptc.ui.stance_hint>
+  <ptc.ui.breach_hint>仅按指定目标破拆，不会拆己方潜艇</ptc.ui.breach_hint>
+  <ptc.ui.roar_hint>野性怒吼也会击晕友军</ptc.ui.roar_hint>
+  <ptc.ui.rally>集合</ptc.ui.rally>
+  <ptc.ui.withdraw>撤退</ptc.ui.withdraw>
+  <ptc.ui.pick_hint> · 左键确认，右键或 Esc 取消</ptc.ui.pick_hint>
+  <ptc.ui.close>关闭</ptc.ui.close>
+  <ptc.ui.escort_wait> · 等待带领</ptc.ui.escort_wait>
+  <ptc.ui.combat_hint>　空嘴撕咬，Shift 头锤，叼物时在陆地踢击</ptc.ui.combat_hint>
+  <ptc.ui.leader>跟随对象  ›  </ptc.ui.leader>
+  <ptc.ui.stance>交战 · </ptc.ui.stance>
+  <ptc.ui.roar_locked>野性怒吼 · 未学习</ptc.ui.roar_locked>
+  <ptc.ui.roar>野性怒吼</ptc.ui.roar>
+  <ptc.ui.return_blocked>返航受阻，原地待命</ptc.ui.return_blocked>
+  <ptc.ui.path_blocked>路径受阻，已停止前进</ptc.ui.path_blocked>
+  <ptc.ui.juvenile>幼年</ptc.ui.juvenile>
+  <ptc.ui.subadult>亚成年</ptc.ui.subadult>
+  <ptc.ui.adult>成年</ptc.ui.adult>
+  <ptc.ui.prime>壮年</ptc.ui.prime>
+  <ptc.ui.veteran>老兵</ptc.ui.veteran>
+  <ptc.ui.solo>未编队</ptc.ui.solo>
+  <ptc.ui.pack_number>编队 </ptc.ui.pack_number>
+  <ptc.ui.all>全队 ×</ptc.ui.all>
+  <ptc.ui.single>单独</ptc.ui.single>
+  <ptc.ui.in_memory>阵亡纪念 · </ptc.ui.in_memory>
+  <ptc.ui.transferred>旧档转入</ptc.ui.transferred>
+  <ptc.ui.gift>安全官赠送</ptc.ui.gift>
+  <ptc.ui.hatched>孵化</ptc.ui.hatched>
+  <ptc.ui.recruited>入队</ptc.ui.recruited>
+  <ptc.ui.service>服役 {0:0.0} 小时    航行 {1}    击杀 {2}    救援 {3}    探索 {4}</ptc.ui.service>
+  <ptc.ui.joined>入队</ptc.ui.joined>
+  <ptc.ui.settlement>第 {0} 次结算</ptc.ui.settlement>
+  <ptc.ui.product_failed>宠物产物提交异常：</ptc.ui.product_failed>
+  <ptc.ui.torso>躯干 / 全身</ptc.ui.torso>
+  <ptc.ui.head>头部</ptc.ui.head>
+  <ptc.ui.left_leg>左腿</ptc.ui.left_leg>
+  <ptc.ui.right_leg>右腿</ptc.ui.right_leg>
+  <ptc.ui.tail>尾部</ptc.ui.tail>
+  <ptc.ui.mouth>叼取</ptc.ui.mouth>
+  <ptc.ui.armor>护甲</ptc.ui.armor>
+  <ptc.ui.pack>背囊</ptc.ui.pack>
+  <ptc.ui.collar>项圈</ptc.ui.collar>
+  <ptc.ui.tether>牵引</ptc.ui.tether>
+  <ptc.ui.orders>指令</ptc.ui.orders>
+  <ptc.ui.records>迅猛龙指令 · 编队和生涯</ptc.ui.records>
+  <ptc.ui.sense>感官</ptc.ui.sense>
+  <ptc.ui.sense_hint>感官 · 陆上红色热成像只显示 10 米内隐藏活物，水下仅在屏幕边缘提示声音和回波方向</ptc.ui.sense_hint>
+  <ptc.ui.call>吼叫</ptc.ui.call>
+  <ptc.ui.call_hint>自由吼叫 · 长按连续发声，水下发出回波。开启感官查看方位</ptc.ui.call_hint>
+  <ptc.ui.homing_hint>归巢本能 · 感知母舰方位</ptc.ui.homing_hint>
+  <ptc.ui.light_hint>开关手电筒</ptc.ui.light_hint>
+  <ptc.ui.sonar_hint>开关手持声呐界面</ptc.ui.sonar_hint>
+  <ptc.ui.roar_allies>野性怒吼 · 也会击晕友军</ptc.ui.roar_allies>
+  <ptc.ui.scooter_hint>推进器 · 水下移动时按住 Shift</ptc.ui.scooter_hint>
+  <ptc.ui.hydrophone>水听 ×5</ptc.ui.hydrophone>
+  <ptc.ui.eavesdrop>窃听 ×10</ptc.ui.eavesdrop>
+  <ptc.ui.loaded>已载入 · 单人战役</ptc.ui.loaded>
+  <ptc.ui.duplicate_load>发现重复船员标识，已中止载入。</ptc.ui.duplicate_load>
+  <ptc.ui.mismatch>迅猛龙物种或职业不匹配，请核对模组和备份。</ptc.ui.mismatch>
+  <ptc.ui.default_name>迅猛龙 </ptc.ui.default_name>
+  <ptc.ui.leave_warning>以下伙伴尚未回船。确认遗留将让它们和携带物品永久离队。</ptc.ui.leave_warning>
+  <ptc.ui.away>尚未回船</ptc.ui.away>
+  <ptc.ui.recall>召回</ptc.ui.recall>
+  <ptc.ui.wait>继续等待</ptc.ui.wait>
+  <ptc.ui.leave>确认遗留</ptc.ui.leave>
+  <ptc.ui.controller_blocked>控制器归还受阻，保留原物等待空槽。</ptc.ui.controller_blocked>
+  <ptc.ui.controller_missing>牵引装置缺少控制器定义或专属空槽。</ptc.ui.controller_missing>
+  <ptc.ui.duplicate_tether>牵引装置编号冲突，隔离后到的装置，不补发。</ptc.ui.duplicate_tether>
+  <ptc.ui.duplicate_controller>已清理同一绑定的重复控制器。</ptc.ui.duplicate_controller>
+  <ptc.ui.unpaired>控制器暂未配对，等待对应装置。</ptc.ui.unpaired>
+  <ptc.ui.restore_pending>牵引装置等待原控制器或船员恢复。</ptc.ui.restore_pending>
+  <ptc.ui.removed>牵引端点已移除，控制器归还。</ptc.ui.removed>
+  <ptc.ui.mismatched_tether>牵引身份与存档不符，已解除。</ptc.ui.mismatched_tether>
+  <ptc.ui.extra_controller>一人只能连接一条牵引绳，多余控制器已归还。</ptc.ui.extra_controller>
+  <ptc.ui.body_leaving>遗体即将离场，控制器已归还。</ptc.ui.body_leaving>
+  <ptc.ui.length_hint>每格 0.5 米，最多每秒收放 2 米。</ptc.ui.length_hint>
+  <ptc.ui.reel>收至最短</ptc.ui.reel>
+  <ptc.ui.payout>放至最长</ptc.ui.payout>
+  <ptc.ui.blocked>受阻</ptc.ui.blocked>
+  <ptc.ui.taut>绷紧</ptc.ui.taut>
+  <ptc.ui.slack>松弛</ptc.ui.slack>
+  <ptc.ui.target>目标</ptc.ui.target>
+  <ptc.ui.paid_out>已放</ptc.ui.paid_out>
+  <ptc.ui.span>间距</ptc.ui.span>
+  <ptc.ui.carry_controller>控制器须直接携带，已归还绳装置。</ptc.ui.carry_controller>
+  <ptc.ui.move_closer>请靠近并交给能行动、未连接其他绳的人类。</ptc.ui.move_closer>
+  <ptc.ui.physics_error>牵引物理解算失败，已停用该绳。{0}</ptc.ui.physics_error>
+  <ptc.ui.endpoint_missing>牵引端点暂不可用，控制器已回收。</ptc.ui.endpoint_missing>
+  <ptc.ui.unsafe_span>牵引跨度或物理状态异常，控制器已回收。</ptc.ui.unsafe_span>
+  <ptc.ui.obstructed>绳路受阻，已暂停收紧。请开门、靠近或放绳。</ptc.ui.obstructed>
+</infotexts>

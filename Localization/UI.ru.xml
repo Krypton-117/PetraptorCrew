@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <ptc.ui.unavailable>Раптор не может выполнить этот приказ</ptc.ui.unavailable>
+  <ptc.ui.orders_title>Приказы раптору</ptc.ui.orders_title>
+  <ptc.ui.memorial>Память</ptc.ui.memorial>
+  <ptc.ui.select_obstacle>Выберите разрушаемую преграду, не принадлежащую союзникам</ptc.ui.select_obstacle>
+  <ptc.ui.select_target>Выберите видимую цель в этой области</ptc.ui.select_target>
+  <ptc.ui.follow>За мной</ptc.ui.follow>
+  <ptc.ui.hold>Стоять</ptc.ui.hold>
+  <ptc.ui.return>Назад</ptc.ui.return>
+  <ptc.ui.attack>Атака</ptc.ui.attack>
+  <ptc.ui.goto>Идти</ptc.ui.goto>
+  <ptc.ui.roam>Гулять</ptc.ui.roam>
+  <ptc.ui.guard>Охрана</ptc.ui.guard>
+  <ptc.ui.patrol>Дозор</ptc.ui.patrol>
+  <ptc.ui.eat>Есть</ptc.ui.eat>
+  <ptc.ui.avoid>Обойти</ptc.ui.avoid>
+  <ptc.ui.breach>Пролом</ptc.ui.breach>
+  <ptc.ui.passive>Пассивно</ptc.ui.passive>
+  <ptc.ui.aggressive>Нападать</ptc.ui.aggressive>
+  <ptc.ui.defensive>Защита</ptc.ui.defensive>
+  <ptc.ui.records_hint>Нажмите для просмотра послужных списков и записей о погибших</ptc.ui.records_hint>
+  <ptc.ui.next>Далее</ptc.ui.next>
+  <ptc.ui.stance_hint>Сменить правила боя, сохранив приказ</ptc.ui.stance_hint>
+  <ptc.ui.breach_hint>Только выбранная преграда. Союзные лодки исключены</ptc.ui.breach_hint>
+  <ptc.ui.roar_hint>Дикий рёв оглушает и союзников</ptc.ui.roar_hint>
+  <ptc.ui.rally>Сбор</ptc.ui.rally>
+  <ptc.ui.withdraw>Отход</ptc.ui.withdraw>
+  <ptc.ui.pick_hint> · ЛКМ — выбор, ПКМ или Esc — отмена</ptc.ui.pick_hint>
+  <ptc.ui.close>Закрыть</ptc.ui.close>
+  <ptc.ui.escort_wait> · Ждёт проводника</ptc.ui.escort_wait>
+  <ptc.ui.combat_hint>   Укус, Shift — таран, на суше с занятой пастью — удар ногой</ptc.ui.combat_hint>
+  <ptc.ui.leader>Ведущий  ›  </ptc.ui.leader>
+  <ptc.ui.stance>Бой · </ptc.ui.stance>
+  <ptc.ui.roar_locked>Дикий рёв · Не изучен</ptc.ui.roar_locked>
+  <ptc.ui.roar>Дикий рёв</ptc.ui.roar>
+  <ptc.ui.return_blocked>Путь назад закрыт. Остаюсь на месте.</ptc.ui.return_blocked>
+  <ptc.ui.path_blocked>Путь преграждён. Движение остановлено.</ptc.ui.path_blocked>
+  <ptc.ui.juvenile>Детёныш</ptc.ui.juvenile>
+  <ptc.ui.subadult>Подросток</ptc.ui.subadult>
+  <ptc.ui.adult>Взрослый</ptc.ui.adult>
+  <ptc.ui.prime>Расцвет сил</ptc.ui.prime>
+  <ptc.ui.veteran>Ветеран</ptc.ui.veteran>
+  <ptc.ui.solo>Один</ptc.ui.solo>
+  <ptc.ui.pack_number>Стая </ptc.ui.pack_number>
+  <ptc.ui.all>Все ×</ptc.ui.all>
+  <ptc.ui.single>Один</ptc.ui.single>
+  <ptc.ui.in_memory>В память · </ptc.ui.in_memory>
+  <ptc.ui.transferred>Перенос</ptc.ui.transferred>
+  <ptc.ui.gift>Подарок</ptc.ui.gift>
+  <ptc.ui.hatched>Из яйца</ptc.ui.hatched>
+  <ptc.ui.recruited>Принят</ptc.ui.recruited>
+  <ptc.ui.service>Служба {0:0.0} ч    Рейсы {1}    Убито {2}    Спасено {3}    Открытия {4}</ptc.ui.service>
+  <ptc.ui.joined>Вступление</ptc.ui.joined>
+  <ptc.ui.settlement>Итоги рейса {0}</ptc.ui.settlement>
+  <ptc.ui.product_failed>Не удалось сохранить продукцию питомца. </ptc.ui.product_failed>
+  <ptc.ui.torso>Туловище / тело</ptc.ui.torso>
+  <ptc.ui.head>Голова</ptc.ui.head>
+  <ptc.ui.left_leg>Левая нога</ptc.ui.left_leg>
+  <ptc.ui.right_leg>Правая нога</ptc.ui.right_leg>
+  <ptc.ui.tail>Хвост</ptc.ui.tail>
+  <ptc.ui.mouth>Пасть</ptc.ui.mouth>
+  <ptc.ui.armor>Броня</ptc.ui.armor>
+  <ptc.ui.pack>Вьюк</ptc.ui.pack>
+  <ptc.ui.collar>Ошейник</ptc.ui.collar>
+  <ptc.ui.tether>Трос</ptc.ui.tether>
+  <ptc.ui.orders>Приказы</ptc.ui.orders>
+  <ptc.ui.records>Приказы раптору · Стая и послужные списки</ptc.ui.records>
+  <ptc.ui.sense>Чутьё</ptc.ui.sense>
+  <ptc.ui.sense_hint>На суше красным отмечены скрытые живые существа в радиусе 10 м. Под водой направление звуков и эха видно только по краям экрана</ptc.ui.sense_hint>
+  <ptc.ui.call>Зов</ptc.ui.call>
+  <ptc.ui.call_hint>Удерживайте для повторного зова. Под водой зов создаёт импульс. Включите чутьё, чтобы видеть направление</ptc.ui.call_hint>
+  <ptc.ui.homing_hint>Чувство дома · Направление к основной лодке</ptc.ui.homing_hint>
+  <ptc.ui.light_hint>Переключить фонарь</ptc.ui.light_hint>
+  <ptc.ui.sonar_hint>Открыть или закрыть панель ручного сонара</ptc.ui.sonar_hint>
+  <ptc.ui.roar_allies>Дикий рёв · Оглушает и союзников</ptc.ui.roar_allies>
+  <ptc.ui.scooter_hint>Скутер · Удерживайте Shift при плавании</ptc.ui.scooter_hint>
+  <ptc.ui.hydrophone>Гидрофон ×5</ptc.ui.hydrophone>
+  <ptc.ui.eavesdrop>Подслушивание ×10</ptc.ui.eavesdrop>
+  <ptc.ui.loaded>Загружено · Одиночная кампания</ptc.ui.loaded>
+  <ptc.ui.duplicate_load>Повторяется идентификатор члена экипажа. Загрузка прервана.</ptc.ui.duplicate_load>
+  <ptc.ui.mismatch>Вид раптора не соответствует профессии. Проверьте мод и резервную копию.</ptc.ui.mismatch>
+  <ptc.ui.default_name>Раптор </ptc.ui.default_name>
+  <ptc.ui.leave_warning>Эти спутники ещё снаружи. Если их оставить, экипаж навсегда потеряет их и их груз.</ptc.ui.leave_warning>
+  <ptc.ui.away>Спутники за бортом</ptc.ui.away>
+  <ptc.ui.recall>Позвать</ptc.ui.recall>
+  <ptc.ui.wait>Ждать</ptc.ui.wait>
+  <ptc.ui.leave>Оставить</ptc.ui.leave>
+  <ptc.ui.controller_blocked>Гнездо занято. Исходный пульт сохранён до освобождения гнезда.</ptc.ui.controller_blocked>
+  <ptc.ui.controller_missing>Нет определения пульта или свободного гнезда троса.</ptc.ui.controller_missing>
+  <ptc.ui.duplicate_tether>Повторяется идентификатор троса. Второе устройство изолировано без выдачи нового пульта.</ptc.ui.duplicate_tether>
+  <ptc.ui.duplicate_controller>Удалён дубликат пульта с той же привязкой.</ptc.ui.duplicate_controller>
+  <ptc.ui.unpaired>Непривязанный пульт ожидает своё устройство.</ptc.ui.unpaired>
+  <ptc.ui.restore_pending>Ожидание исходного пульта троса или члена экипажа.</ptc.ui.restore_pending>
+  <ptc.ui.removed>Конец троса удалён. Пульт возвращён.</ptc.ui.removed>
+  <ptc.ui.mismatched_tether>Идентификаторы троса не совпадают с сохранением. Связь разорвана.</ptc.ui.mismatched_tether>
+  <ptc.ui.extra_controller>На человека допускается один трос. Лишний пульт возвращён.</ptc.ui.extra_controller>
+  <ptc.ui.body_leaving>Тело покидает раунд. Пульт возвращён.</ptc.ui.body_leaving>
+  <ptc.ui.length_hint>Шаг 0.5 м, скорость до 2 м/с.</ptc.ui.length_hint>
+  <ptc.ui.reel>Смотать</ptc.ui.reel>
+  <ptc.ui.payout>Отпустить</ptc.ui.payout>
+  <ptc.ui.blocked>Застрял</ptc.ui.blocked>
+  <ptc.ui.taut>Натянут</ptc.ui.taut>
+  <ptc.ui.slack>Свободен</ptc.ui.slack>
+  <ptc.ui.target>Цель</ptc.ui.target>
+  <ptc.ui.paid_out>Выдано</ptc.ui.paid_out>
+  <ptc.ui.span>Дистанция</ptc.ui.span>
+  <ptc.ui.carry_controller>Носите пульт в личной ячейке. Пульт возвращён к тросу.</ptc.ui.carry_controller>
+  <ptc.ui.move_closer>Подойдите к дееспособному человеку без другого троса.</ptc.ui.move_closer>
+  <ptc.ui.physics_error>Ошибка расчёта троса. Линия отключена. {0}</ptc.ui.physics_error>
+  <ptc.ui.endpoint_missing>Конец троса недоступен. Пульт возвращён.</ptc.ui.endpoint_missing>
+  <ptc.ui.unsafe_span>Недопустимая длина или физическое состояние троса. Пульт возвращён.</ptc.ui.unsafe_span>
+  <ptc.ui.obstructed>Трос зацепился. Подтягивание остановлено. Откройте проход, подойдите ближе или отпустите трос.</ptc.ui.obstructed>
+</infotexts>

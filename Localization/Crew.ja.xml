@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Japanese" translatedname="日本語" nowhitespace="true">
+  <JobName.ptc_raptor>ラプター船員</JobName.ptc_raptor>
+  <JobDescription.ptc_raptor>護衛、物資の運搬、深海での救助を任せられる仲間。</JobDescription.ptc_raptor>
+  <entitydescription.petraptoregg>医療用ファブリケーターでマッドラプターの卵とデメントナイト塊から作成。生理食塩水を入れ、成長して孵化するのを待とう。</entitydescription.petraptoregg>
+  <talenttree.ptc_c>基礎</talenttree.ptc_c>
+  <talenttree.ptc_p>捕食者</talenttree.ptc_p>
+  <talenttree.ptc_g>守護者</talenttree.ptc_g>
+  <talenttree.ptc_e>遠征者</talenttree.ptc_e>
+  <talentname.ptc_c1>頑丈な体</talentname.ptc_c1>
+  <talentdescription.ptc_c1>最大生命力が25増加する。</talentdescription.ptc_c1>
+  <talentname.ptc_c2>軽い足取り</talentname.ptc_c2>
+  <talentdescription.ptc_c2>陸上と水中の移動速度が10%上昇する。</talentdescription.ptc_c2>
+  <talentname.ptc_c3>好奇心</talentname.ptc_c3>
+  <talentdescription.ptc_c3>ミッションの獲得経験値が20%増加する。表彰と勲章は対象外。</talentdescription.ptc_c3>
+  <talentname.ptc_c4>高速治癒</talentname.ptc_c4>
+  <talentdescription.ptc_c4>咬傷、切り傷、鈍的外傷、銃創、深部組織損傷による生命力の減少を毎秒合計0.15回復する。出血の強度も毎秒0.1低下する。</talentdescription.ptc_c4>
+  <talentname.ptc_c5>強靭な神経</talentname.ptc_c5>
+  <talentdescription.ptc_c5>スタン時間が40%短縮される。</talentdescription.ptc_c5>
+  <talentname.ptc_c6>足並みを揃えて</talentname.ptc_c6>
+  <talentdescription.ptc_c6>指定した船員を追従中、移動速度が10%上昇する。</talentdescription.ptc_c6>
+  <talentname.ptc_p1>鋭い牙</talentname.ptc_p1>
+  <talentdescription.ptc_p1>直接近接攻撃による咬傷と出血が25%増加する。</talentdescription.ptc_p1>
+  <talentname.ptc_p2>狩猟本能</talentname.ptc_p2>
+  <talentdescription.ptc_p2>本来の近接攻撃のクールダウンが20%短縮される。</talentdescription.ptc_p2>
+  <talentname.ptc_p3>血の宴</talentname.ptc_p3>
+  <talentdescription.ptc_p3>くわえた生物の死体を食べ、最大生命力の5%まで回復する。効果は死体ごとに全員で四回まで。出血を優先し、咬傷、切り傷、鈍的外傷、臓器損傷にも有効。</talentdescription.ptc_p3>
+  <talentname.ptc_p4>狂乱</talentname.ptc_p4>
+  <talentdescription.ptc_p4>生きている敵に攻撃を当てるたびに近接攻撃速度が5%上昇する。最大五回。15秒間命中しないとすべて解除される。</talentdescription.ptc_p4>
+  <talentname.ptc_p5>頂点捕食者</talentname.ptc_p5>
+  <talentdescription.ptc_p5>生きている有機体の敵への直接近接ダメージが25%、高速遊泳速度が15%上昇する。</talentdescription.ptc_p5>
+  <talentname.ptc_p6>野性の咆哮</talentname.ptc_p6>
+  <talentdescription.ptc_p6>半径6 m以内の自身を除く生きた有機体を、味方も含め3秒間スタンさせる。壁に遮られ、スタン耐性の影響を受ける。クールダウン45秒。</talentdescription.ptc_p6>
+  <talentname.ptc_g1>厚い外皮</talentname.ptc_g1>
+  <talentdescription.ptc_g1>天然の甲殻が剥がれる係数が50%低下する。</talentdescription.ptc_g1>
+  <talentname.ptc_g2>不屈</talentname.ptc_g2>
+  <talentdescription.ptc_g2>最大生命力が50増加する。</talentdescription.ptc_g2>
+  <talentname.ptc_g3>忠実な護衛</talentname.ptc_g3>
+  <talentdescription.ptc_g3>追従先を脅かす敵を優先する。対象の5 m以内で護衛中、物理耐性がさらに15%上昇する。</talentdescription.ptc_g3>
+  <talentname.ptc_g4>群れの狩り</talentname.ptc_g4>
+  <talentdescription.ptc_g4>生存中、船員が野生生物に与える直接ダメージが15%増加する。船員が操作する砲塔も対象。重複しない。</talentdescription.ptc_g4>
+  <talentname.ptc_g5>深海の安らぎ</talentname.ptc_g5>
+  <talentdescription.ptc_g5>生存中、船員に50%の精神病耐性を与える。既存の症状は治さず、効果は重複しない。</talentdescription.ptc_g5>
+  <talentname.ptc_g6>最後の砦</talentname.ptc_g6>
+  <talentdescription.ptc_g6>意識を失うか瀕死になるまで敵対生物に狙われやすくなる。生命力が負になった後の猶予が四倍になる。最大生命力は変わらない。</talentdescription.ptc_g6>
+  <talentname.ptc_e1>水流適応</talentname.ptc_e1>
+  <talentdescription.ptc_e1>遊泳速度が20%上昇し、水流の影響が50%減少する。</talentdescription.ptc_e1>
+  <talentname.ptc_e2>帰巣本能</talentname.ptc_e2>
+  <talentdescription.ptc_e2>距離を問わず母艦の方向を青色で感知できる。切替式。装備も電力も不要。</talentdescription.ptc_e2>
+  <talentname.ptc_e3>死んだふり</talentname.ptc_e3>
+  <talentdescription.ptc_e3>脱力を2秒間続けると、起き上がるまで敵の注意をそらす。攻撃や環境からのダメージは受ける。</talentdescription.ptc_e3>
+  <talentname.ptc_e4>省エネ</talentname.ptc_e4>
+  <talentdescription.ptc_e4>戦術首輪の懐中電灯、携帯ソナー、水中スクーターの電池消費量を50%削減する。</talentdescription.ptc_e4>
+  <talentname.ptc_e5>深淵の救助</talentname.ptc_e5>
+  <talentdescription.ptc_e5>船員を引く時の追加抵抗が50%減少し、スタン耐性が20%上昇する。ロープの張力は残る。</talentdescription.ptc_e5>
+  <talentname.ptc_e6>同族の絆</talentname.ptc_e6>
+  <talentdescription.ptc_e6>生存中、野生のマッドラプターと船員が互いに友好的になる。挑発すると反撃されることがある。</talentdescription.ptc_e6>
+</infotexts>

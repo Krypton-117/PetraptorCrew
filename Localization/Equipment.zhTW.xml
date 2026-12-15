@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<infotexts language="Traditional Chinese" nowhitespace="true" translatedname="中文(繁體)">
+  <entityname.ptc_armor>生物甲殼強化裝甲</entityname.ptc_armor>
+  <entitydescription.ptc_armor>活性纖維鎖定甲殼，降低 80% 脫殼系數。器官損傷抗性 20%，擊暈抗性 50%，免疫直接電擊。人工撞角可在頭甲脫落後繼續頭槌。不提供額外常規減傷。</entitydescription.ptc_armor>
+  <entityname.ptc_pack>迅猛龍背囊</entityname.ptc_pack>
+  <entitydescription.ptc_pack>主包有 20 格，末尾兩格各掛一個實體貨箱。卸下時保留貨物。</entitydescription.ptc_pack>
+  <entityname.ptc_collar>戰術項圈</entityname.ptc_collar>
+  <entitydescription.ptc_collar>依次裝入手電筒、手持聲納和水下推進器。設備和電池需另備，各自供電。用圖示開關燈光和聲納介面，在水下按住衝刺鍵推進。沒電時仍可快速游泳。</entitydescription.ptc_collar>
+  <entityname.ptc_tether>牽引繩裝置</entityname.ptc_tether>
+  <entitydescription.ptc_tether>由清醒的人類安裝在迅猛龍身上。取出配對控制器直接隨身攜帶即可連接，換手不解繩。選中控制器調節長度。附屬格只接收本裝置的控制器。</entitydescription.ptc_tether>
+  <entityname.ptc_controller>牽引繩控制器</entityname.ptc_controller>
+  <entitydescription.ptc_controller>人類隨身攜帶時維持牽引。手持可調繩長，丟棄時解繩並歸還原裝置。無需電池，不能單獨製造、出售或分解。</entitydescription.ptc_controller>
+</infotexts>

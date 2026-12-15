@@ -19,7 +19,7 @@ The [engineering guide](docs/creature-crew.md) walks through controller handoff,
 1. Back up the campaign and its rolling backups. Exit the game before updating. Use one installation of Petraptor Crew at a time.
 2. Extract the **win64** release archive under the game's `LocalMods` folder so that `LocalMods/PetraptorCrew/filelist.xml` exists. For an upgrade, move the old package outside `LocalMods` first. The optional [installer](tools/install.ps1) supports version backups.
 3. Enable the mod and review the game's native plugin prompt. Review the source and approve only if you trust the plugin. Start with a campaign copy. Avoid saving a campaign with a raptor while the mod is missing.
-4. At a medical fabricator, use a mudraptor egg and dementonite to make a pet egg. Add saline and wait for it to hatch. Open **Raptor orders** above the inventory, choose a human leader and select **Follow**.
+4. Already have a Petraptor egg? Put **Saline** inside and wait for it to hatch. To make one, unlock the Assistant talent **The Friends We Made**, then combine a Mudraptor Egg and a Dementonite Cluster at a Medical Fabricator. Open **Raptor orders** above the inventory, choose a human leader and select **Follow**.
 5. Select the raptor on the crew list for direct control. Aim with the right mouse button and attack with the left. Hold Shift for a ram. Bite and ram recover separately. With a loaded mouth on land, the alternate action is a kick.
 
 ## Life aboard

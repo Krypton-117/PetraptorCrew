@@ -11,6 +11,8 @@ Test target is the Windows 1.15.38.1 client. The public source build and the Win
 
 The isolated graphical client did not reach a campaign during this release check. Real gameplay images used for promotion come from earlier development builds. The checks above do not establish final visual appearance, font fit, multiplayer support or Steam achievement behavior.
 
+[Earlier instrumented client observations](observations.md) include the unsuccessful and successful ladder trials, changes in target eligibility, medical treatment and a blocked route. Their recorded build identifiers distinguish them from the 1.2.5 assembly.
+
 ## Manual checks for players and maintainers
 
 Use a copy of a campaign. Check the upper jaw, eyes, lower jaw, armor and roster portrait facing both ways. Repeat after a natural plate detaches. On later growth stages, inspect the portrait before and after a voyage. Confirm that human faces and wild creatures are unchanged. Try switching control, escorting a diver through an airlock and receiving medical treatment. Report the version, stage, equipment and reproduction steps.

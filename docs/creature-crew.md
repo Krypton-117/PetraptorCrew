@@ -1,6 +1,6 @@
 # A creature with a career
 
-[中文技术说明](creature-crew.zh-CN.md)
+[中文技术说明](creature-crew.zh-CN.md) · [Hook map, ladder case and upstream sources](engineering.md) · [Related work and roadmap](prior-art.md) · [Client observations](observations.md)
 
 **Orders change priorities inside the original animal AI.** Giving a raptor a guard order leaves the native `EnemyAIController` in charge. The order identifies a leader, affects which targets are eligible and how they rank, and constrains movement. Taking control from the roster pauses the autonomous update and hands input to the player. The crew record supplies long-term identity and services without starting a human controller.
 

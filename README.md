@@ -6,7 +6,7 @@ Raise a pet mudraptor from a hatchling to a veteran. Send it to escort a diver, 
 
 **Barotrauma 1.15.38.1 · Windows x64 · Single-player campaign**
 
-[中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.5](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.5)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) · [中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.5](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.5)
 
 ## One animal controller, one persistent crew record
 
@@ -18,10 +18,20 @@ The central design problem is how to give a creature a career without replacing 
 
 The [engineering guide](docs/creature-crew.md) walks through controller handoff, corpse provenance, airlock crossings, growth and a rendering bug caused by giving an animal a human career record. The current implementation targets pet mudraptors. Other species require explicit adaptations.
 
+### Inside the implementation
+
+[Code walkthrough](docs/engineering.md) · [Related mods and acknowledgments](docs/prior-art.md) · [Client measurements](docs/observations.md)
+
+The first veteran we tested selected a ladder and tried to climb. Its vertical travel was 0.1 display units. Following the animation and interaction calls revealed two separate axes that needed attention. The [walkthrough](docs/engineering.md#why-the-raptor-turns-upright) shows what changed and how we measured it.
+
+[![Ladder test and collider orientation](docs/ladder-en.png)](docs/engineering.md#why-the-raptor-turns-upright)
+
+**Roadmap.** We plan to adapt **every vanilla creature** for crew service, each with **species-specific items and a way to recruit it**. The pet mudraptor is the first supported species. Thanks to the [pet AI, growth and non-human character modders](docs/prior-art.md) who explored these questions before us.
+
 ## First voyage
 
 1. Back up the campaign and its rolling backups. Exit the game before updating. Use one installation of Petraptor Crew at a time.
-2. Extract the **win64** release archive under the game's `LocalMods` folder so that `LocalMods/PetraptorCrew/filelist.xml` exists. For an upgrade, move the old package outside `LocalMods` first. The optional [installer](tools/install.ps1) supports version backups.
+2. Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) or install the local release. For a local install, extract the **win64** release archive under the game's `LocalMods` folder so that `LocalMods/PetraptorCrew/filelist.xml` exists. For an upgrade, move the old package outside `LocalMods` first. The optional [installer](tools/install.ps1) supports version backups.
 3. Enable the mod and review the game's native plugin prompt. Review the source and approve only if you trust the plugin. Start with a campaign copy. Avoid saving a campaign with a raptor while the mod is missing.
 4. Already have a Petraptor egg? Put **Saline** inside and wait for it to hatch. To make one, unlock the Assistant talent **The Friends We Made**, then combine a Mudraptor Egg and a Dementonite Cluster at a Medical Fabricator. Open **Raptor orders** above the inventory, choose a human leader and select **Follow**.
 5. Select the raptor on the crew list for direct control. Aim with the right mouse button and attack with the left. Hold Shift for a ram. Bite and ram recover separately. With a loaded mouth on land, the alternate action is a kick.

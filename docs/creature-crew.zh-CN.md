@@ -2,6 +2,8 @@
 
 [English · 架构图与完整实现](creature-crew.md) · [安装与玩法](../README.zh-CN.md)
 
+[原版源码、补丁逐项说明与爬梯实测](engineering.zh-CN.md) · [前作致谢和全物种计划](prior-art.zh-CN.md) · [实机记录](observations.md)
+
 **给迅猛龙下指令，主要是调整原版动物 AI 的行为优先级。** 指令同时指定目标、执行条件和活动范围。自主行动始终由游戏原有的 `EnemyAIController` 负责。船员档案给它名字、职业、经验、天赋和存档身份，不会再启动一套人类 AI。
 
 ## 一条护卫指令如何生效

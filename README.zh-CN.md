@@ -2,7 +2,7 @@
 
 把宠物迅猛龙从幼年养到老兵。它可以跟在潜水员身后、背着物资返航，也可以由你接管，把受伤的船员拖回气闸。
 
-适用于《潜渊症》1.15.38.1 Windows x64 单人战役。[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=schinese) · [下载 1.2.5](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.5) · [English](README.md) · [生物船员 AI 实现](docs/creature-crew.zh-CN.md)
+适用于《潜渊症》1.15.38.1 Windows x64 单人战役。[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=schinese) · [下载 1.2.6](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.6) · [English](README.md) · [生物船员 AI 实现](docs/creature-crew.zh-CN.md)
 
 ## 第一次带龙出舱
 
@@ -22,6 +22,7 @@
 - 自主攻击和捕猎只针对敌对生物。自主吃尸体需要能够确认它生前敌对，手操仍能主动抓握和进食。
 - 自主出入潜艇要求实际跟随人类经过同一个开口。单独下达护卫、攻击、前往或返航等指令不会授予通行权。
 - 幼年、亚成年、成年、壮年、老兵共五阶段。四系 24 项天赋，支持编队、生涯记录、阵亡纪念，以及装甲、背囊、项圈和牵引绳。人类医生可以救治伙伴。
+- 直接操控迅猛龙时，最低环境光照提高到约 35%。不产生实体光源，不改变热感探测或视线遮挡。
 - 水听始终开启。陆上红色热感只显示 10 米内被遮挡的活物，水下只在屏幕边缘提示声音和回波方向。
 - 1.2.5 修复五个阶段的上颚取图错误。幼龙没有天然头甲，所以最显眼。界面、装备、天赋和提示随游戏切换简中、繁中、英文、日文和俄文。
 

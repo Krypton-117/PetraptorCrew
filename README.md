@@ -6,7 +6,7 @@ Raise a pet mudraptor from a hatchling to a veteran. Send it to escort a diver, 
 
 **Barotrauma 1.15.38.1 · Windows x64 · Single-player campaign**
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) · [中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.5](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.5)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) · [中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.6](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.6)
 
 ## One animal controller, one persistent crew record
 
@@ -41,6 +41,7 @@ The first veteran we tested selected a ladder and tried to climb. Its vertical t
 - Five bodies from juvenile to veteran, four talent branches and 24 talents. A level-up sets the next growth stage for a campaign transition.
 - Separate stance and order controls, packs, guard duty, service records and a memorial. Bring companions aboard before leaving.
 - Shell reinforcement, cargo packs, tactical collars, tether controllers and treatment by human medics.
+- Direct control raises the ambient-light floor to about 35% for the raptor. It creates no light source and does not change thermal sensing or line of sight.
 - On land, thermal sensing highlights obscured living beings within 10 m. Underwater, sound and echo bearings appear at the screen edges. Hydrophone hearing stays on.
 - English, Simplified Chinese, Traditional Chinese, Japanese and Russian. The plugin UI has an English fallback.
 

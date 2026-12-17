@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<contentpackage name="Petraptor Crew | 迅猛龙船员" corepackage="false" modversion="1.2.5" gameversion="1.15.38.1">
+<contentpackage name="Petraptor Crew | 迅猛龙船员" corepackage="false" modversion="1.2.6" gameversion="1.15.38.1">
   <PluginInfo file="%ModDir%/PluginInfo.xml" />
   <Text file="%ModDir%/Localization/Crew.en.xml" />
   <Text file="%ModDir%/Localization/Equipment.en.xml" />

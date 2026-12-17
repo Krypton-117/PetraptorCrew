@@ -12,6 +12,9 @@ try {
  python -X utf8 -B tools/localization-test.py
  if($LASTEXITCODE){throw 'Text contract failed'}
  Invoke-PtcCheck 'compile'
+ Invoke-PtcCheck 'compile' @('-Module','Equip')
+ & pwsh -NoProfile -File 'src/Equip/verify.ps1' -ClientRoot $Game
+ if($LASTEXITCODE){throw 'Night vision equipment verification failed'}
  Invoke-PtcCheck 'compile' @('-ContactProbe')
  $scratch=New-Item -ItemType Directory -Path (Join-Path $root ('obj/check-'+[Guid]::NewGuid().ToString('N')))
  $pack=New-Item -ItemType Directory -Path (Join-Path $scratch.FullName 'PetraptorCrew')

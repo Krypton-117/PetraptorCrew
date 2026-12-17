@@ -4,7 +4,7 @@
 
 **A guard order changes the priorities of the animal already in the game.** The mod supplies a particular leader, adjusts the candidates and their weights, and limits the area in which the animal can act. Formation slots, ladders and airlocks also need movement and body-specific rules. This guide follows a guard assignment through those layers.
 
-Target versions are Petraptor Crew 1.2.5 and the Windows single-player client 1.15.38.1. Upstream references pin the [public source for that version](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f). The installed assembly identifies a different commit. We checked the hooks against the installed signatures, instructions and behavior. The [instrumented client runs](observations.md) predate this release. See [1.2.5 verification](verification.md) for the scope of the newer checks.
+Target versions are Petraptor Crew 1.2.6 and the Windows single-player client 1.15.38.1. Upstream references pin the [public source for that game version](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f). The installed assembly identifies a different commit. We checked the hooks against the installed signatures, instructions and behavior. Earlier instrumented client runs are listed in [observations](observations.md). The new night-vision hook lifecycle is checked offline in [`src/Equip/verify.ps1`](../src/Equip/verify.ps1); that check does not establish in-game image quality.
 
 ## What the game already provides
 
@@ -72,6 +72,12 @@ L2 used the same veteran rig and a 128-unit hatch opening. Its measured climb an
 - Human medics keep their own AI. [AllowRescue](../src/Combat/Health.cs#L31-L41) narrows the rescue objective's pet exclusion for managed crew only. All other checks remain in place. B11 observed one native autonomous treatment with vitality rising from −4 to 0. That observation establishes the treatment in that scenario.
 - [Corpse evidence](../src/Combat/State.cs#L43-L107) captures hostility before death, commits the result only after confirmed death and clears it on revival. In P5, three same-species bodies with different histories were reloaded. Only the confirmed hostile one qualified for autonomous feeding. Unknown origin fails closed. The player's grab and eating inputs remain separate.
 - A career record can also affect drawing. The [upper jaw case](creature-crew.md#6-diagnose-a-missing-upper-jaw) explains the species and job checks around human face selection. The [portrait path](../src/Equip/WildSkin.cs#L38-L66) handles head, lower jaw and armor independently.
+
+## Night vision during direct control
+
+`InstallSenses` patches `LightManager.RenderLightMap`. Its prefix proceeds only when lighting is enabled and the locally controlled character is a registered raptor. `BeginNightVision` records the global and per-hull ambient colors, then raises each RGB channel to 89/255 (about 34.9%). This is an ambient-map floor, not an emitted light or a thermal-range setting.
+
+The postfix samples the finished light map for thermal sensing and removes the temporary ambient delta from those samples. The Harmony finalizer restores the original global and hull colors even when rendering throws; plugin disposal also clears a leftover active state. The thermal threshold, wall occlusion and underwater edge-bearing path are unchanged. The targeted lifecycle and hook registration are covered by the offline equipment verifier; no screenshot or performance claim is inferred from that test.
 
 ## Reproducing the checks on another species
 

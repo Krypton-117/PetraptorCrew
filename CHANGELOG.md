@@ -1,5 +1,9 @@
 # Changes
 
+## 1.2.6
+
+- Add a 35% ambient-light floor while the player directly controls a registered raptor. The Harmony finalizer restores the original light values after rendering, and thermal sampling subtracts the temporary ambient delta. No light entity, thermal-threshold change or line-of-sight override is added.
+
 ## 1.2.5
 
 - Preserve the upper head frame on all five creature rigs. A human face index in the career record could select a different area of the creature texture on every draw.

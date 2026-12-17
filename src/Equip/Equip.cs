@@ -88,6 +88,7 @@ internal static partial class Equip
     internal static void Reset()
     {
         ResetAcoustics();
+        ResetNightVision();
         ResetSenses();
         ResetSkin();
         ResetLayers();

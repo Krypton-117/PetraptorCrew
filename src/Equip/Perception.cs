@@ -35,7 +35,10 @@ internal static partial class Equip
     private static void InstallSenses(Harmony h)
     {
         // LOS is finished here. Nothing has yet been composited onto the back buffer.
-        Patch(h, typeof(LightManager), nameof(LightManager.RenderLightMap), postfix: nameof(SampleSenses));
+        h.Patch(AccessTools.DeclaredMethod(typeof(LightManager), nameof(LightManager.RenderLightMap)),
+            prefix: new HarmonyMethod(typeof(Equip), nameof(BeginNightVision)),
+            postfix: new HarmonyMethod(typeof(Equip), nameof(SampleSenses)),
+            finalizer: new HarmonyMethod(typeof(Equip), nameof(EndNightVision)));
         Patch(h, typeof(GameScreen), nameof(GameScreen.DrawMap), postfix: nameof(DrawSenses));
     }
 
@@ -157,7 +160,7 @@ internal static partial class Equip
         hasMap = true;
     }
 
-    private static float Signal(Vector2 screen)
+    private static float Signal(Vector2 screen, Camera cam)
     {
         if (!InView(screen)) { return 0; }
         if (!hasMap)
@@ -165,17 +168,20 @@ internal static partial class Equip
             // A device reset may temporarily invalidate a render target. Do not drop the
             // navigation channel or turn the entire view red while maps are unavailable.
             var lm = GameMain.LightManager;
-            Color ambient = lm.AmbientLight;
+            Color ambient = OriginalNightAmbient(lm.AmbientLight);
             return lm.LightingEnabled ? (ambient.R + ambient.G + ambient.B) / 3f : 255;
         }
         int x = Math.Clamp((int)(screen.X * LightWidth / viewWidth), 0, LightWidth - 1);
         int y = Math.Clamp((int)(screen.Y * LightHeight / viewHeight), 0, LightHeight - 1);
         int offset = (y * 2 * LightWidth) + x;
-        Color light = samples[offset], mask = samples[offset + LightWidth];
+        Color light = RemoveNightVisionFloor(samples[offset], NightVisionDelta(screen, cam));
+        Color mask = samples[offset + LightWidth];
         // A bright wall behind a black LOS mask cannot make its occupants visible.
         if (mask.R < 130) { return 0; }
         return (.26f * light.R + .60f * light.G + .14f * light.B) * (mask.R / 255f);
     }
+
+    private static float Signal(Vector2 screen) => Signal(screen, GameMain.GameScreen?.Cam);
 
     private static void SenseEntity(Character entity, Camera cam)
     {
@@ -193,10 +199,10 @@ internal static partial class Equip
     private static bool VisibleAt(Camera cam, Vector2 screen, Entity entity, float threshold)
     {
         var eyes = observer.AnimController.GetLimb(LimbType.Head) as ISpatialEntity ?? observer;
-        if (Signal(screen) >= threshold && (entity == null || ISpatialEntity.CheckVisibility(entity, eyes, true))) { return true; }
+        if (Signal(screen, cam) >= threshold && (entity == null || ISpatialEntity.CheckVisibility(entity, eyes, true))) { return true; }
         return entity is Character animal && Usable(animal.AnimController.GetLimb(LimbType.Head)) &&
             animal.AnimController.GetLimb(LimbType.Head) is { } head &&
-            Signal(cam.WorldToScreen(head.body.DrawPosition)) >= threshold && ISpatialEntity.CheckVisibility(head, eyes, true);
+            Signal(cam.WorldToScreen(head.body.DrawPosition), cam) >= threshold && ISpatialEntity.CheckVisibility(head, eyes, true);
     }
 
     // Native sonar hull vertices are simulation units relative to the sub, not world pixels.
@@ -220,7 +226,7 @@ internal static partial class Equip
                 var p = Vector2.Lerp(a, b, j / (float)n);
                 if (!InView(p)) { continue; }
                 inside++;
-                if (Signal(p) >= (homeSeen ? 55 : 78)) { lit++; }
+                if (Signal(p, cam) >= (homeSeen ? 55 : 78)) { lit++; }
             }
         }
         return inside > 0 && lit >= Math.Min(inside, Math.Max(2, inside / 6));

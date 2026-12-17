@@ -14,10 +14,14 @@ namespace PetraptorCrew;
 public sealed class CrewPlugin : IBarotraumaPlugin
 {
     private Harmony harmony;
+
+    internal static bool SupportsGameVersion(Version version) => version != null &&
+        version.Major == 1 && version.Minor == 15 && version >= new Version(1, 15, 38, 1);
+
     public void Init()
     {
         var version = typeof(Character).Assembly.GetName().Version;
-        if(version != new Version(1,15,38,1)) throw new NotSupportedException("Petraptor Crew requires 1.15.38.1 / 需要 1.15.38.1");
+        if (!SupportsGameVersion(version)) throw new NotSupportedException("Petraptor Crew requires Barotrauma 1.15.38.1 or a later 1.15 hotfix.");
         harmony=PluginServiceProvider.GetService<IHarmonyProvider>().GetHarmony();
         var hooks=PluginServiceProvider.GetService<ISimpleHookService>();
         try

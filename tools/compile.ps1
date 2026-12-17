@@ -2,7 +2,12 @@ param([Parameter(Mandatory)][string]$Game,[string]$Module='', [string]$Output=''
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $gameDll=Join-Path $Game 'Barotrauma.dll'
-if([Reflection.AssemblyName]::GetAssemblyName($gameDll).Version.ToString() -ne '1.15.38.1'){throw 'Expected Barotrauma 1.15.38.1'}
+$gameVersion=[Reflection.AssemblyName]::GetAssemblyName($gameDll).Version
+if($gameVersion.Major -ne 1 -or $gameVersion.Minor -ne 15 -or $gameVersion -lt [version]'1.15.38.1'){throw "Unsupported Barotrauma version $gameVersion; expected 1.15.38.1 or a later 1.15 hotfix"}
+$metadata=Get-Content -LiteralPath "$root\src\Metadata.cs" -Raw
+$declaredVersion=[regex]::Match($metadata,'AssemblyMetadata\("GameVersion",\s*"([^"]+)"\)').Groups[1].Value
+$package=[xml](Get-Content -LiteralPath "$root\filelist.xml" -Raw)
+if($declaredVersion -cne $gameVersion.ToString() -or $package.contentpackage.gameversion -cne $gameVersion.ToString()) { throw "Build metadata must target installed Barotrauma $gameVersion" }
 $compiler=Get-ChildItem -Path "$env:ProgramFiles\dotnet\sdk\*\Roslyn\bincore\csc.dll" |Sort-Object FullName -Descending|Select-Object -First 1
 if(!$compiler){throw 'Install a .NET SDK supporting C# 10'}
 $target=if($Module){$Module}else{'PetraptorCrew'}

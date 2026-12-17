@@ -1,6 +1,6 @@
 # Verification for v1.2.5
 
-Test target is the Windows 1.15.38.1 client. The public source build and the Windows release produced the same DLL SHA-256, `a215f6fc1b7d3da131c02d7c85bd8a6122212e9d86095b98fc4e916fdcf13d78`.
+The 1.2.5 test target was the Windows 1.15.38.1 client. Its public source build and Windows release produced the same DLL SHA-256, `a215f6fc1b7d3da131c02d7c85bd8a6122212e9d86095b98fc4e916fdcf13d78`. The 1.2.7 hotfix is separately rebuilt and checked against the installed 1.15.40.0 client; see its changelog for the exact scope.
 
 | Check | Result and boundary |
 | --- | --- |

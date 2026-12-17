@@ -24,7 +24,7 @@ internal static partial class Equip
 
     private static void InstallDevices(Harmony h)
     {
-        // Both component classes are internal in 1.15.38.1. Use the public ItemComponent surface.
+        // Use the public ItemComponent surface for device activation checks.
         var sonar = typeof(ItemComponent).Assembly.GetType("Barotrauma.Items.Components.Sonar", true);
         sonarRange = (float)AccessTools.Field(sonar, "DefaultSonarRange").GetRawConstantValue();
         sonarMode = AccessTools.Property(sonar, "CurrentMode") ?? throw new MissingMemberException(sonar.FullName, "CurrentMode");

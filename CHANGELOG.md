@@ -1,5 +1,9 @@
 # Changes
 
+## 1.2.7
+
+- Support Barotrauma 1.15.38.1 and later 1.15 hotfixes. Rebuild against the installed game version and retain runtime IL shape checks so incompatible hooks still fail closed.
+
 ## 1.2.6
 
 - Add a 35% ambient-light floor while the player directly controls a registered raptor. The Harmony finalizer restores the original light values after rendering, and thermal sampling subtracts the temporary ambient delta. No light entity, thermal-threshold change or line-of-sight override is added.

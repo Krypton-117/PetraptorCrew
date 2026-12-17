@@ -2,7 +2,7 @@
 
 把宠物迅猛龙从幼年养到老兵。它可以跟在潜水员身后、背着物资返航，也可以由你接管，把受伤的船员拖回气闸。
 
-适用于《潜渊症》1.15.38.1 Windows x64 单人战役。[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=schinese) · [下载 1.2.6](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.6) · [English](README.md) · [生物船员 AI 实现](docs/creature-crew.zh-CN.md)
+适用于《潜渊症》1.15.38.1 及之后的 1.15 热更新（已对 1.15.40.0 重建验证），Windows x64 单人战役。[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=schinese) · [下载 1.2.7](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.7) · [English](README.md) · [生物船员 AI 实现](docs/creature-crew.zh-CN.md)
 
 ## 第一次带龙出舱
 

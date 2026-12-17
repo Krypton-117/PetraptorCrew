@@ -4,7 +4,7 @@
 
 **A guard order changes the priorities of the animal already in the game.** The mod supplies a particular leader, adjusts the candidates and their weights, and limits the area in which the animal can act. Formation slots, ladders and airlocks also need movement and body-specific rules. This guide follows a guard assignment through those layers.
 
-Target versions are Petraptor Crew 1.2.6 and the Windows single-player client 1.15.38.1. Upstream references pin the [public source for that game version](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f). The installed assembly identifies a different commit. We checked the hooks against the installed signatures, instructions and behavior. Earlier instrumented client runs are listed in [observations](observations.md). The new night-vision hook lifecycle is checked offline in [`src/Equip/verify.ps1`](../src/Equip/verify.ps1); that check does not establish in-game image quality.
+The published 1.2.6 build targeted Windows client 1.15.38.1. Hotfix 1.2.7 removes the exact-version startup lock and is rebuilt against 1.15.40.0; the runtime keeps a 1.15-line guard and checks rewritten IL shapes before installing hooks. Upstream references pin the [public source for the earlier game version](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f). The installed assembly identifies a different commit. Earlier instrumented client runs are listed in [observations](observations.md). The night-vision hook lifecycle check does not establish in-game image quality.
 
 ## What the game already provides
 

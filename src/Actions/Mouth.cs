@@ -390,7 +390,7 @@ internal static partial class Actions
         return ConfirmBite(true, anim, body);
     }
 
-    // 1.15.38.1: enter vanilla DragCharacter after its centre-only visibility and
+    // Enter vanilla DragCharacter after its centre-only visibility and
     // distance checks. Our prefix checked the actual limb in both submarine frames.
     // Keep EatingSpeed / (sqrt(mass) * 10), eatTimer, head/jaw animation, OnEating,
     // gore, the native whole-cycle gate, joint selection and final removal/OnEat.

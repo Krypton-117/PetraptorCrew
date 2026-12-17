@@ -77,7 +77,7 @@ internal static partial class Care
             }
         }
         if (hungerWrites != 1 || happinessWrites != 1 || selectors != 4 || heights != 2)
-            throw new InvalidOperationException("Unexpected PetBehavior.Update IL (1.15.38.1)");
+            throw new InvalidOperationException("Unexpected PetBehavior.Update IL; refusing to install an incompatible rewrite.");
     }
 
     private static bool Play(PetBehavior __instance, Character player)

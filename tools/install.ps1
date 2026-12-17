@@ -89,7 +89,7 @@ function Read-PtcXml([byte[]]$Bytes) {
     } finally { $stream.Dispose() }
 }
 
-function Assert-PtcAssembly([byte[]]$Bytes) {
+function Assert-PtcAssembly([byte[]]$Bytes, [version]$GameVersion) {
     # PEReader inspects metadata without loading or executing the supplied assembly.
     $stream = [IO.MemoryStream]::new($Bytes, $false)
     try {
@@ -102,11 +102,11 @@ function Assert-PtcAssembly([byte[]]$Bytes) {
             $gameReference = $false
             foreach ($assembly in $meta.AssemblyReferences) {
                 $reference = $meta.GetAssemblyReference($assembly)
-                if ($meta.GetString($reference.Name) -ceq 'Barotrauma' -and $reference.Version -eq [version]'1.15.38.1') {
+                if ($meta.GetString($reference.Name) -ceq 'Barotrauma' -and $reference.Version -eq $GameVersion) {
                     $gameReference = $true
                 }
             }
-            if (!$gameReference) { throw 'DLL 未引用 Barotrauma 1.15.38.1。' }
+            if (!$gameReference) { throw "DLL 未引用包声明的 Barotrauma $GameVersion。" }
             $entry = $false
             foreach ($handle in $meta.TypeDefinitions) {
                 $type = $meta.GetTypeDefinition($handle)
@@ -133,7 +133,7 @@ function Assert-PtcAssembly([byte[]]$Bytes) {
     } finally { $stream.Dispose() }
 }
 
-function Assert-PtcRelease($Files) {
+function Assert-PtcRelease($Files, [switch]$RequireTargetVersion) {
     foreach ($required in $manifest,'filelist.xml','PluginInfo.xml','PetraptorCrew.dll') {
         if (!$Files.ContainsKey($required)) { throw "缺少本模组文件 $required，拒绝覆盖。" }
     }
@@ -153,10 +153,18 @@ function Assert-PtcRelease($Files) {
     if ($seen.Count + 1 -ne $Files.Count) { throw '包中有清单未列出的文件。' }
     $xml = Read-PtcXml $Files['filelist.xml']
     $root = $xml.DocumentElement
+    $gameVersion = $null
+    try { $gameVersion = [version]$root.GetAttribute('gameversion') } catch { }
     if ($root.get_Name() -cne 'contentpackage' -or $root.GetAttribute('name') -cnotin 'Petraptor Crew | 迅猛龙船员','Petraptor Crew' -or
-        $root.GetAttribute('corepackage') -ne 'false' -or $root.GetAttribute('gameversion') -ne '1.15.38.1' -or
+        $root.GetAttribute('corepackage') -ne 'false' -or
         $root.SelectNodes('PluginInfo').Count -ne 1 -or $root.SelectSingleNode('PluginInfo').GetAttribute('file') -cne '%ModDir%/PluginInfo.xml') {
         throw '无法确认是适用本游戏版本的 Petraptor Crew 包。'
+    }
+    if ($null -eq $gameVersion -or $gameVersion.Major -ne 1 -or $gameVersion.Minor -ne 15 -or $gameVersion -lt [version]'1.15.38.1') {
+        throw 'Petraptor Crew 仅支持 Barotrauma 1.15.38.1 及之后的 1.15 热更新。'
+    }
+    if ($RequireTargetVersion -and $gameVersion -ne $script:TargetGameVersion) {
+        throw "安装包目标版本 $gameVersion 与当前游戏版本 $script:TargetGameVersion 不符。"
     }
     foreach ($child in $root.SelectNodes('*')) {
         $path = $child.GetAttribute('file')
@@ -171,7 +179,7 @@ function Assert-PtcRelease($Files) {
         $main.GetAttribute('platforms') -ne 'Windows' -or $main.GetAttribute('targets') -ne 'Client') {
         throw 'PluginInfo.xml 的插件路径、平台或目标不符。'
     }
-    Assert-PtcAssembly $Files['PetraptorCrew.dll']
+    Assert-PtcAssembly $Files['PetraptorCrew.dll'] $gameVersion
 }
 
 function New-PtcFiles {
@@ -206,7 +214,10 @@ function Read-PtcTree([string]$Base, [bool]$Installed) {
             $files.Add($relative, [IO.File]::ReadAllBytes($entry.FullName))
         }
     }
-    if ($files.Count -or !$Installed -or !$archives.Count) { Assert-PtcRelease $files }
+    if ($files.Count -or !$Installed -or !$archives.Count) {
+        if ($Installed) { Assert-PtcRelease $files }
+        else { Assert-PtcRelease $files -RequireTargetVersion }
+    }
     $archives.Sort([StringComparer]::Ordinal)
     return [pscustomobject]@{Files=$files; Archives=$archives}
 }
@@ -406,6 +417,10 @@ try {
     Assert-PtcStopped
     $gameRoot = Resolve-PtcFolder $Game
     Assert-PtcPlain ([IO.Path]::Combine($gameRoot, 'Barotrauma.exe')) $false
+    $script:TargetGameVersion = [Reflection.AssemblyName]::GetAssemblyName([IO.Path]::Combine($gameRoot, 'Barotrauma.dll')).Version
+    if ($script:TargetGameVersion.Major -ne 1 -or $script:TargetGameVersion.Minor -ne 15 -or $script:TargetGameVersion -lt [version]'1.15.38.1') {
+        throw "不支持此游戏版本 $($script:TargetGameVersion)。"
+    }
     $mods = [IO.Path]::Combine($gameRoot, 'LocalMods')
     Assert-PtcPlain $mods $true
     $target = [IO.Path]::Combine($mods, 'PetraptorCrew')
@@ -429,6 +444,7 @@ try {
         $selected = if ($Backup) { $Backup } else { $installed.Archives[-1] }
         if (!$installed.Archives.Contains($selected)) { throw '备份名必须是当前模组备份目录内的完整 ZIP 文件名。' }
         $after = Read-PtcBackup $selected
+        Assert-PtcRelease $after -RequireTargetVersion
         $action = 'Rollback'
     } else {
         $source = Resolve-PtcFolder $Package

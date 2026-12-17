@@ -4,9 +4,9 @@
 
 Raise a pet mudraptor from a hatchling to a veteran. Send it to escort a diver, carry salvage in a pack or take control yourself and tow an injured crewmate home.
 
-**Barotrauma 1.15.38.1 · Windows x64 · Single-player campaign**
+**Barotrauma 1.15.38.1 and later 1.15 hotfixes (1.15.40.0 tested) · Windows x64 · Single-player campaign**
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) · [中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.6](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.6)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856794659&l=english) · [中文说明](README.zh-CN.md) · [Creature crew architecture](docs/creature-crew.md) · [Download v1.2.7](https://github.com/Krypton-117/PetraptorCrew/releases/tag/v1.2.7)
 
 ## One animal controller, one persistent crew record
 

@@ -26,7 +26,7 @@ internal static partial class Care
             yield return code;
             yield return CodeInstruction.Call(typeof(Care), nameof(Produce));
         }
-        if (calls != 1) throw new InvalidOperationException("Unexpected PetBehavior.ItemProduction.Update IL (1.15.38.1)");
+        if (calls != 1) throw new InvalidOperationException("Unexpected PetBehavior.ItemProduction.Update IL; refusing to install an incompatible rewrite.");
     }
 
     private sealed class Product

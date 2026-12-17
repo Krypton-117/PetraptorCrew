@@ -25,7 +25,7 @@ internal static class Acquisition
         var prefab=ItemPrefab.Prefabs[((string)spec.Attribute("egg")).ToIdentifier()];
         var root=prefab.ConfigElement.Element;
         var spawn=root.Descendants().Single(x=>x.Name.LocalName.Equals("spawncharacter",StringComparison.OrdinalIgnoreCase)&&string.Equals((string)x.Attribute("speciesname"),(string)spec.Attribute("species"),StringComparison.OrdinalIgnoreCase));
-        if(!root.Descendants().Any(x=>x.Name.LocalName.Equals("containable",StringComparison.OrdinalIgnoreCase) && (string)x.Attribute("items")== (string)spec.Attribute("hatchItem")))throw new InvalidOperationException("Pet egg recipe differs from 1.15.38.1");
+        if(!root.Descendants().Any(x=>x.Name.LocalName.Equals("containable",StringComparison.OrdinalIgnoreCase) && (string)x.Attribute("items")== (string)spec.Attribute("hatchItem")))throw new InvalidOperationException("Pet egg recipe differs from the expected vanilla content.");
         limit=spawn.Attributes().FirstOrDefault(a=>a.Name.LocalName.Equals("totalmaxcount",StringComparison.OrdinalIgnoreCase));
         originalLimit=limit?.Value;
         if(limit!=null && originalLimit=="2")limit.Value="0";
